@@ -30,6 +30,8 @@ recherche parcourt tout le catalogue de votre abonnement.
 
 Nécessite Home Assistant 2026.11 ou plus récent.
 
+**Vous jouez aussi sur Xbox ou PC ?** [Xbox Game Pass pour Home Assistant](https://github.com/DarthSonic/ha-game-pass) fait la même chose pour les jeux du Game Pass.
+
 ## Installation
 
 **Marketplace :** utilisez le premier bouton ci-dessus, ou ouvrez *Paramètres → Marketplace* et

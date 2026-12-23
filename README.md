@@ -30,6 +30,8 @@ goes through the whole catalog of your plan.
 
 Requires Home Assistant 2026.11 or later.
 
+**Also on Xbox or PC?** [Xbox Game Pass for Home Assistant](https://github.com/DarthSonic/ha-game-pass) does the same for the games of Game Pass.
+
 ## Installation
 
 **Marketplace:** use the first button above, or open *Settings → Marketplace* and add
