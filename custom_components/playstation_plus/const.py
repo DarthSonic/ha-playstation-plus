@@ -76,7 +76,7 @@ STRATEGY_TYPE: Final = "custom:playstation-plus"
 # The dashboard in the sidebar, at the address the dialog for a new one suggests, too.
 DASHBOARD_PATH: Final = "playstation-plus"
 DASHBOARD_TITLE: Final = "PlayStation Plus"
-DASHBOARD_ICON: Final = "mdi:sony-playstation"
+DASHBOARD_ICON: Final = "mdi:controller"
 DEFAULT_DASHBOARD: Final = True
 
 # The stores that have a PlayStation Plus catalog, by country with their languages (each

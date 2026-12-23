@@ -14,6 +14,7 @@ from pytest_homeassistant_custom_component.typing import WebSocketGenerator
 from custom_components import playstation_plus
 from custom_components.playstation_plus.const import (
     CONF_DASHBOARD,
+    DASHBOARD_ICON,
     DASHBOARD_PATH,
     STRATEGY_FILE,
     STRATEGY_TYPE,
@@ -49,6 +50,7 @@ async def test_there_after_the_setup(
     panel = hass.data[DATA_PANELS][DASHBOARD_PATH]
     assert panel.component_name == "lovelace"
     assert panel.sidebar_title == "PlayStation Plus"
+    assert panel.sidebar_icon == "mdi:controller"
     assert panel.require_admin is False
     listed = (await ask(client, "lovelace/dashboards/list"))["result"]
     assert [d["mode"] for d in listed if d["url_path"] == DASHBOARD_PATH] == ["yaml"]
@@ -123,4 +125,7 @@ def test_strategy_type_is_the_one_of_the_file() -> None:
     """The dashboard names the strategy that the file registers."""
     file = playstation_plus.Path(playstation_plus.__file__).parent / "frontend" / STRATEGY_FILE
     name = STRATEGY_TYPE.removeprefix("custom:")
-    assert f'"ll-strategy-dashboard-{name}"' in file.read_text("utf-8")
+    text = file.read_text("utf-8")
+    assert f'"ll-strategy-dashboard-{name}"' in text
+    # The dialog for a new dashboard suggests the icon the sidebar has.
+    assert f'title: texts(hass).title, icon: "{DASHBOARD_ICON}"' in text

@@ -695,7 +695,7 @@ function searchView(own, T, options) {
 
 class PlaystationPlusDashboardStrategy extends HTMLElement {
   static getCreateSuggestions(hass) {
-    return { title: texts(hass).title, icon: "mdi:sony-playstation" };
+    return { title: texts(hass).title, icon: "mdi:controller" };
   }
 
   static async generate(config, hass) {
