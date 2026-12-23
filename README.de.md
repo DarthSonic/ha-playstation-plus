@@ -12,6 +12,8 @@ geht durch den ganzen Katalog deines Abos.
 [![Öffne deine Home-Assistant-Instanz und richte PlayStation Plus ein.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_plus)
 [![Öffne deine Home-Assistant-Instanz und importiere den Blueprint für Benachrichtigungen.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fplaystation_plus%2Fplaystation_plus_news.yaml)
 
+![Die Ansicht Neu des Dashboards: die Monatsspiele mit den verbleibenden Tagen und die neuen Spiele aus Spielekatalog und Klassiker-Katalog](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/dashboard.jpg)
+
 > [!TIP]
 > **Kostenlos und Open Source.** Wenn dir die Integration nützt, kannst du ihre Entwicklung unterstützen, auf GitHub oder ohne Konto auf Ko-fi:
 >
@@ -119,10 +121,16 @@ actions:
 *PlayStation Plus* erscheint in der Seitenleiste, sobald die Integration eingerichtet ist. Ein Klick auf ein Spiel
 öffnet seine Details mit Screenshots, Beschreibung, Bewertung und dem Knopf *Merken*.
 
+![Die Details eines Spiels: Screenshots, der Knopf zum Merken, Bewertung, Abo, Katalog, Plattform, Herausgeber, Altersfreigabe, Preis und Beschreibung](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
+
+![Auf dem Handy: die Liste der Monatsspiele und neuen Spiele und die Details eines Spiels über den ganzen Bildschirm](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)
+
 - **Neu:** die Monatsspiele und was in die Kataloge kam.
 - **Kommt & geht:** angekündigte Spiele, deine Merkliste und entfernte Spiele.
 - **Meine PlayStation:** nur mit der [Integration PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) von Home Assistant: Trophäen, was du und deine Freunde spielen, und deine Konsole. [Richte sie ein](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network), dann erscheint die Ansicht nach einem Neuladen der Seite.
 - **Suche:** alle Spiele deines Abos mit Text und Filtern.
+
+![Die Ansicht Suche: Suchfeld, Sortierung, Filter mit der Zahl der Spiele, die jeder zeigen würde, und die Spiele mit dem nötigen Abo](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
 Dieses Dashboard lässt sich nicht bearbeiten. Für ein eigenes schalte in den Optionen *Dashboard in der
 Seitenleiste* aus und wähle dann *Einstellungen → Dashboards → Dashboard hinzufügen → PlayStation Plus* (unter

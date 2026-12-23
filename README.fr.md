@@ -12,6 +12,8 @@ recherche parcourt tout le catalogue de votre abonnement.
 [![Ouvrez votre instance Home Assistant et configurez PlayStation Plus.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_plus)
 [![Ouvrez votre instance Home Assistant et importez le blueprint de notification.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fplaystation_plus%2Fplaystation_plus_news.yaml)
 
+![La vue Nouveautés du tableau de bord : les jeux mensuels avec les jours restants, et les nouveaux jeux du catalogue de jeux et du catalogue des classiques](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/dashboard.jpg)
+
 > [!TIP]
 > **Gratuit et open source.** Si l'intégration vous est utile, vous pouvez soutenir son développement, sur GitHub ou, sans compte, sur Ko-fi :
 >
@@ -120,10 +122,16 @@ actions:
 *PlayStation Plus* apparaît dans la barre latérale dès que l'intégration est configurée. Un clic sur un jeu ouvre
 ses détails : captures, description, note et le bouton *Suivre*.
 
+![Les détails d'un jeu : captures d'écran, le bouton de suivi, note, abonnement, catalogue, plateforme, éditeur, classification, prix et description](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
+
+![Sur un téléphone : la liste des jeux mensuels et des nouveaux jeux, et les détails d'un jeu sur tout l'écran](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)
+
 - **Nouveautés :** les jeux mensuels et ce qui a rejoint les catalogues.
 - **Arrivées et départs :** les jeux annoncés, votre liste de suivi et les jeux retirés.
 - **Ma PlayStation :** seulement avec l'[intégration PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) de Home Assistant : trophées, ce à quoi vous et vos amis jouez, et votre console. [Configurez-la](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network) et la vue apparaît après un rechargement de la page.
 - **Recherche :** tous les jeux de votre abonnement avec texte et filtres.
+
+![La vue Recherche : un champ de recherche, le tri, les filtres avec le nombre de jeux que chacun afficherait, et les jeux avec l'abonnement nécessaire](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
 Ce tableau de bord n'est pas modifiable. Pour en avoir un à vous, désactivez *Tableau de bord dans la barre
 latérale* dans les options, puis choisissez *Paramètres → Tableaux de bord → Ajouter un tableau de bord →

@@ -12,6 +12,8 @@ goes through the whole catalog of your plan.
 [![Open your Home Assistant instance and start setting up PlayStation Plus.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_plus)
 [![Open your Home Assistant instance and import the notification blueprint.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fplaystation_plus%2Fplaystation_plus_news.yaml)
 
+![The dashboard's New view: the monthly games with the days left to claim them, and the new games of the Game Catalog and the Classics Catalog](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/dashboard.jpg)
+
 > [!TIP]
 > **Free and open source.** If the integration is useful to you, you can support its development, on GitHub or, without an account, on Ko-fi:
 >
@@ -117,10 +119,16 @@ actions:
 *PlayStation Plus* appears in the sidebar as soon as the integration is set up. A click on a game opens its
 details with screenshots, description, rating and the button *Watch*.
 
+![The details of a game: screenshots, the Watch button, rating, plan, catalog, platform, publisher, age rating, price and description](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
+
+![On a phone: the list of monthly and new games, and the details of one game filling the screen](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)
+
 - **New:** the monthly games and what joined the catalogs.
 - **Coming & going:** announced games, your watchlist and removed games.
 - **My PlayStation:** only with the [PlayStation Network integration](https://www.home-assistant.io/integrations/playstation_network/) of Home Assistant: trophies, what you and your friends play, and your console. [Set it up](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network), and the view appears after a reload of the page.
 - **Search:** all games of your plan with text and filters.
+
+![The Search view: a search box, the sort order, filters with the number of games each would show, and the games with the plan they need](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
 This dashboard cannot be edited. For one of your own, turn off *Dashboard in the sidebar* in the options, then
 choose *Settings → Dashboards → Add dashboard → PlayStation Plus* (under *Community dashboards*). You adjust it in

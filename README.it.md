@@ -12,6 +12,8 @@ attraversa tutto il catalogo del tuo abbonamento.
 [![Apri la tua istanza di Home Assistant e configura PlayStation Plus.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_plus)
 [![Apri la tua istanza di Home Assistant e importa il blueprint per le notifiche.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fplaystation_plus%2Fplaystation_plus_news.yaml)
 
+![La vista Novità della dashboard: i giochi mensili con i giorni rimasti e i nuovi giochi del catalogo giochi e del catalogo dei classici](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/dashboard.jpg)
+
 > [!TIP]
 > **Gratuita e open source.** Se l'integrazione ti è utile, puoi sostenerne lo sviluppo, su GitHub o, senza account, su Ko-fi:
 >
@@ -119,10 +121,16 @@ actions:
 *PlayStation Plus* appare nella barra laterale appena configuri l'integrazione. Un clic su un gioco apre i dettagli
 con screenshot, descrizione, valutazione e il pulsante *Segui*.
 
+![I dettagli di un gioco: screenshot, il pulsante per seguirlo, valutazione, abbonamento, catalogo, piattaforma, editore, classificazione, prezzo e descrizione](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
+
+![Su un telefono: l'elenco dei giochi mensili e nuovi, e i dettagli di un gioco a tutto schermo](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)
+
 - **Novità:** i giochi mensili e ciò che è entrato nei cataloghi.
 - **Arrivi e partenze:** i giochi annunciati, quelli che segui e quelli rimossi.
 - **La mia PlayStation:** solo con l'[integrazione PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) di Home Assistant: trofei, a cosa giocate tu e i tuoi amici, e la tua console. [Configurala](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network) e la vista appare dopo aver ricaricato la pagina.
 - **Cerca:** tutti i giochi del tuo abbonamento con testo e filtri.
+
+![La vista Ricerca: un campo di ricerca, l'ordinamento, i filtri con il numero di giochi che ciascuno mostrerebbe, e i giochi con l'abbonamento necessario](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
 Questa dashboard non si può modificare. Per averne una tua, disattiva *Dashboard nella barra laterale* nelle opzioni,
 poi scegli *Impostazioni → Dashboard → Aggiungi dashboard → PlayStation Plus* (in *Dashboard della community*). Quella
