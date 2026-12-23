@@ -2,19 +2,29 @@
 
 **English** · [Deutsch](https://github.com/DarthSonic/ha-playstation-plus/blob/main/README.de.md) · [Français](https://github.com/DarthSonic/ha-playstation-plus/blob/main/README.fr.md) · [Español](https://github.com/DarthSonic/ha-playstation-plus/blob/main/README.es.md) · [Italiano](https://github.com/DarthSonic/ha-playstation-plus/blob/main/README.it.md)
 
-Shows the PlayStation Plus monthly games and the new, announced and removed games of the Game Catalog in Home Assistant.
+Know which games PlayStation Plus brings each month, until when you can claim the monthly games, and
+when a game you wait for arrives. A ready-made dashboard shows them with their cover art, and a search
+goes through the whole catalog of your plan.
 
 <!-- ha-marketplace:exclude-start -->
 [![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DarthSonic&repository=ha-playstation-plus&category=integration)
 <!-- ha-marketplace:exclude-end -->
 [![Open your Home Assistant instance and start setting up PlayStation Plus.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_plus)
+[![Open your Home Assistant instance and import the notification blueprint.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fplaystation_plus%2Fplaystation_plus_news.yaml)
 
 > [!TIP]
 > **Free and open source.** If the integration is useful to you, you can support its development, on GitHub or, without an account, on Ko-fi:
 >
 > [![Sponsor me on GitHub](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/sponsor-github.svg)](https://github.com/sponsors/DarthSonic) [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darthsonic)
 
-- **What it does.** One line per feature, starting with the benefit for the user.
+- **No account, no API key.** The integration reads what Sony shows everyone: the PlayStation Store, playstation.com and the PlayStation Blog.
+- **For your country and plan.** Essential, Extra or Premium: sensors, calendar, notifications and dashboard show the games of the plan you have, from the store of your country.
+- **Never miss a monthly game.** The last day to claim them is a sensor and a calendar entry, and a reminder comes a few days before.
+- **Watchlist.** Watch games from the dashboard, or type any title into the to-do list, also one PlayStation Plus does not have yet. You hear when it is announced, arrives or is removed.
+- **Notifications anywhere.** A blueprint sends news to phones (with cover and store link), notify entities, TVs, Alexa, text-to-speech, a persistent notification or your own actions.
+- **Dashboard included.** Lists with covers, a details dialog with screenshots, and a search with filters for catalog, platform, genre, age rating and streaming.
+- **Better with the PlayStation Network integration.** If you use it, the dashboard gets a view with your trophies, your friends and your console.
+- **In five languages.** English, German, French, Spanish and Italian. Corrections are welcome in an [issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
 Requires Home Assistant 2026.11 or later.
 
@@ -29,14 +39,107 @@ configuration and restart Home Assistant.
 
 ## Setup
 
-Use the second button above, or open *Settings → Devices & services → Add integration* and pick
-*PlayStation Plus*. The options of the entry set how often it updates.
+*Settings → Devices & services → Add integration → PlayStation Plus*, or the second button above.
+
+| Field | What it does |
+| --- | --- |
+| Store (language and country) | Like `en-GB` or `de-DE`. Titles, prices and the games on offer depend on it. |
+| Your plan | Essential shows the monthly games, Extra adds the Game Catalog, Premium also the Classics Catalog. Sony does not tell the integration which plan you have, so choose it yourself. |
+
+*Configure* on the integration's page changes the plan and these:
+
+| Option | Default | What it does |
+| --- | --- | --- |
+| New games of the last weeks | 5 | How long a game counts as new, or as removed. |
+| Check every | 6 h | Hours between two checks. |
 
 ## Entities
 
 | Entity | Shows |
 | --- | --- |
-| *Count* | The number of items, with the items as an attribute for dashboard cards |
+| *Monthly games* | The monthly games you can claim now |
+| *Claim deadline* | The last day to claim them; `estimated` is true when Sony has not named it |
+| *New games* ¹ | Games that joined the Game Catalog or the Classics Catalog in the last weeks |
+| *Coming soon* | Announced games that are not there yet |
+| *Next arrival* | The day of the next announced games |
+| *Removed games* ¹ | Games that have left the catalogs in the last weeks |
+| *Catalog size* ¹ | Games in the catalogs of your plan |
+| *Watched games* | The games on your watchlist and how they stand |
+| *Watchlist (to-do list)* | Add a title, tick it off or remove it |
+| *Schedule (calendar)* | Arrivals and claim deadlines as all-day events |
+| *News (event)* | Fires `monthly`, `added`, `announced`, `removed`, `deadline` or `watchlist` |
+| *Claim reminder: days before (number)* | When the reminder comes; 0 sends none |
+
+¹ Only with Extra or Premium. The lists are in the attribute `games`, each game with `title`, `image`, `url`,
+`date`, `until`, `genres`, `platforms`, `rating` and more. They are not written to the recorder database.
+
+The first check after setup only learns the lists; news comes from the second one on.
+
+## Good to know
+
+- **Sony names no departures.** Catalog games leave without a notice the integration could read, so there is no “leaving soon” for them. They show up under *Removed games* once they are missing from the store in two checks in a row.
+- **Dates can differ by country.** Announcements come from the PlayStation Blog, which since June 2026 gives its dates for the US, the UK and Japan. Whether a game is there is always read from the store of your country.
+- **Estimated deadlines.** If the blog does not name the last day of the monthly games, the integration takes the day before the first Tuesday of the next month and marks it as estimated.
+- **Streaming needs Premium** and is not offered in every country.
+- **The interfaces are not documented.** Sony can change them at any time. The entities then keep their last content, and the log says what failed, until an update of the integration.
+
+## Notifications
+
+Import the blueprint with the third button above, or under *Settings → Automations & scenes → Blueprints*
+with this address:
+
+```
+https://github.com/DarthSonic/ha-playstation-plus/blob/main/blueprints/automation/playstation_plus/playstation_plus_news.yaml
+```
+
+Then create an automation from it, choose the kinds of news and any mix of targets, and pick the language
+of the messages. *Run* in the automation editor sends a test message.
+
+Without the blueprint, trigger on the event entity yourself:
+
+```yaml
+triggers:
+  - trigger: event.received
+    target:
+      entity_id: event.playstation_plus_news
+    options:
+      event_type: [added]
+actions:
+  - action: notify.notify
+    data:
+      title: New on PlayStation Plus
+      message: "{{ trigger.to_state.attributes.titles | join(', ') }}"
+```
+
+## Dashboard
+
+*Settings → Dashboards → Add dashboard → PlayStation Plus* (under *Community dashboards*). A click on a game
+opens its details with screenshots, description, rating and the button *Watch*.
+
+- **New:** the monthly games and what joined the catalogs.
+- **Coming & going:** announced games, your watchlist and removed games.
+- **My PlayStation:** only with the [PlayStation Network integration](https://www.home-assistant.io/integrations/playstation_network/) of Home Assistant: trophies, what you and your friends play, and your console. [Set it up](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network), and the view appears after a reload of the page.
+- **Search:** all games of your plan with text and filters.
+
+The dashboard can be adjusted in its raw configuration. `layout: grid` shows covers instead of lists;
+`my_playstation`, `search` and `sponsor` set to `false` leave a view or the footer out:
+
+```yaml
+strategy:
+  type: custom:playstation-plus
+  layout: grid
+  my_playstation: false
+```
+
+The lists are also a card of their own for any dashboard:
+
+```yaml
+type: custom:playstation-plus-games
+entity: sensor.playstation_plus_new_games
+catalog: game_catalog
+layout: grid
+limit: 6
+```
 
 ## Support
 
