@@ -1,0 +1,50 @@
+{
+  "entity": {
+    "calendar": {
+      "calendar": {
+        "default": "mdi:calendar-star"
+      }
+    },
+    "event": {
+      "news": {
+        "default": "mdi:bullhorn-outline"
+      }
+    },
+    "number": {
+      "deadline_days": {
+        "default": "mdi:bell-ring-outline"
+      }
+    },
+    "todo": {
+      "watchlist": {
+        "default": "mdi:bookmark-multiple-outline"
+      }
+    },
+    "sensor": {
+      "monthly_games": {
+        "default": "mdi:gift-outline"
+      },
+      "claim_deadline": {
+        "default": "mdi:timer-sand"
+      },
+      "new_games": {
+        "default": "mdi:new-box"
+      },
+      "coming_soon": {
+        "default": "mdi:calendar-arrow-right"
+      },
+      "next_arrival": {
+        "default": "mdi:calendar-clock"
+      },
+      "removed_games": {
+        "default": "mdi:calendar-arrow-left"
+      },
+      "catalog_size": {
+        "default": "mdi:bookshelf"
+      },
+      "watchlist": {
+        "default": "mdi:bookmark-outline"
+      }
+    }
+  }
+}

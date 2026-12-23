@@ -1,0 +1,788 @@
+{
+ "plus-games-list": [
+  {
+   "conceptId": 10002684,
+   "name": "ASTRO BOT",
+   "nameEn": "ASTRO BOT",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10002684",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 6",
+    "name": "USK_6"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2024-09-05T22:00:00Z",
+   "productId": "EP9000-PPSA21567_00-0000000000000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10007896,
+   "name": "Atomfall PS4™ & PS5™",
+   "nameEn": "Atomfall PS4™ & PS5™",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10007896",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/b2ee4642335bdc52702636666f5dd4af74a50ea71987f7c9.png",
+   "genre": [
+    "ADVENTURE"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5",
+    "PS4"
+   ],
+   "releaseDate": "2025-03-27T14:00:00Z",
+   "productId": "UP4363-PPSA15493_00-ATOMFALLBASEGAME",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10013889,
+   "name": "Cricket 26 - The Official Game of the Ashes",
+   "nameEn": "Cricket 26 - The Official Game of the Ashes",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10013889",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/eade5a7a3e4292d77b5c60771f68c45870f8b6c33058c74b.png",
+   "genre": [
+    "SPORTS"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-11-19T14:00:00Z",
+   "productId": "EP6665-PPSA28053_00-C260000000000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10001538,
+   "name": "DEATH STRANDING 2: ON THE BEACH",
+   "nameEn": "DEATH STRANDING 2: ON THE BEACH",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10001538",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2711/cbc6c3135660ec68eacc766959a766b36d7ce3fa6010ca88.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-06-25T22:00:00Z",
+   "productId": "JP9000-PPSA02015_00-DS2OTB0000000001",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10010018,
+   "name": "DRAGON QUEST III HD-2D Remake",
+   "nameEn": "DRAGON QUEST III HD-2D Remake",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10010018",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png",
+   "genre": [
+    "ROLE_PLAYING_GAMES"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2024-11-13T23:00:00Z",
+   "productId": "EP0082-PPSA20613_00-00000000000000EU",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10008191,
+   "name": "DYNASTY WARRIORS: ORIGINS",
+   "nameEn": "DYNASTY WARRIORS: ORIGINS",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10008191",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3101/2ba9c1b910e2d5544ffa9d2dc648bf5c16008e4244e4b5f2.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-01-16T23:00:00Z",
+   "productId": "JP0106-PPSA15972_00-DWORIGINSGAME000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 232248,
+   "name": "Fallout 76 PS4 & PS5",
+   "nameEn": "Fallout 76 PS4 & PS5",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/232248",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
+   "genre": [
+    "ROLE_PLAYING_GAMES"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-09-15T16:00:00Z",
+   "productId": "EP1003-PPSA30933_00-PROJECTSYMES0000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10001850,
+   "name": "God of War Ragnarök",
+   "nameEn": "God of War Ragnarök",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10001850",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/b69c06fb108299866057126b0d3a0530bdf96a39d2ce1cb9.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2022-11-08T23:00:00Z",
+   "productId": "EP9000-PPSA08330_00-GOWRAGNAROK00000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10001996,
+   "name": "Hell Let Loose",
+   "nameEn": "Hell Let Loose",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10001996",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+   "genre": [
+    "SHOOTER"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2021-10-04T22:00:00Z",
+   "productId": "EP4064-PPSA02421_00-4832440202735862",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10000886,
+   "name": "Horizon Forbidden West™",
+   "nameEn": "Horizon Forbidden West™",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10000886",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/9v9q3P2LuokLyI0Tsp4hHq9G.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2022-02-17T23:00:00Z",
+   "productId": "EP9000-PPSA01521_00-FORBIDDENWESTPS5",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10014603,
+   "name": "LEGO® Party!",
+   "nameEn": "LEGO® Party!",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10014603",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
+   "genre": [
+    "PARTY"
+   ],
+   "ageRating": {
+    "description": "USK 0",
+    "name": "USK_0"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-09-30T16:00:00Z",
+   "productId": "EB1794-PPSA29141_00-LEGOPARTYSIEE000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10011704,
+   "name": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+   "nameEn": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10011704",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
+   "genre": [
+    "ADVENTURE",
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-02-20T23:00:00Z",
+   "productId": "JP0177-PPSA24478_00-MAINGAME00000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10007134,
+   "name": "Mafia: The Old Country",
+   "nameEn": "Mafia: The Old Country",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10007134",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/06f677b905f8794395b855a0de3e9fcb42b567e78c50aaed.png",
+   "genre": [
+    "ACTION",
+    "ADVENTURE"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-08-07T22:00:00Z",
+   "productId": "EP1001-PPSA14299_00-00000NEROPS5SIEE",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10012545,
+   "name": "MARVEL Cosmic Invasion",
+   "nameEn": "MARVEL Cosmic Invasion",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10012545",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-12-01T16:00:00Z",
+   "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10000606,
+   "name": "Mass Effect™ Legendary Edition",
+   "nameEn": "Mass Effect™ Legendary Edition",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10000606",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2517/xK2b8gY5A5oyYlc1pnUUVEm5.png",
+   "genre": [
+    "UNIQUE"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS4"
+   ],
+   "releaseDate": "2021-05-13T22:00:00Z",
+   "productId": "EP0006-CUSA19515_00-METR000000000000",
+   "streamingSupported": false
+  },
+  {
+   "conceptId": 10009931,
+   "name": "Monster Energy Supercross 25 - The Official Video Game",
+   "nameEn": "Monster Energy Supercross 25 - The Official Video Game",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10009931",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1409/fa3f9b7d40c4b31a7247bf908a73e99391fe6c465926edd7.png",
+   "genre": [
+    "SPORTS",
+    "RACING"
+   ],
+   "ageRating": {
+    "description": "USK 0",
+    "name": "USK_0"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-04-09T22:00:00Z",
+   "productId": "EP4356-PPSA20435_00-SUPERCROSS25GAME",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10016581,
+   "name": "MotoGP™26",
+   "nameEn": "MotoGP™26",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10016581",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/bb1ac61cfe78e0f00e4ee4b3112050f93d6978a150c59cda.png",
+   "genre": [
+    "SPORTS",
+    "RACING"
+   ],
+   "ageRating": {
+    "description": "USK 0",
+    "name": "USK_0"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2026-04-28T22:00:00Z",
+   "productId": "EP4356-PPSA32557_00-MOTOGP26FULLGAME",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10018765,
+   "name": "Mycopunk",
+   "nameEn": "Mycopunk",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10018765",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1321/6dafd54c5f7bff9737d2b0c462a8e0852f645571418a3163.png",
+   "genre": [
+    "ACTION",
+    "SHOOTER"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2026-10-20T17:00:00Z",
+   "productId": "UP3643-PPSA36332_00-0420289286760563",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10009028,
+   "name": "Poppy Playtime: Chapter 1",
+   "nameEn": "Poppy Playtime: Chapter 1",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10009028",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2416/f4c095be7b000a29b298dda4b8a1c28f472466b25f44f1f7.png",
+   "genre": [
+    "HORROR"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2024-01-15T14:00:00Z",
+   "productId": "EP8293-PPSA20591_00-0571511008440793",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10010437,
+   "name": "Poppy Playtime: Chapter 2",
+   "nameEn": "Poppy Playtime: Chapter 2",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10010437",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/7981c9f8f122ac08d5febb8b883578b895300f8248f8cb1a.png",
+   "genre": [
+    "HORROR"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2024-09-20T14:00:00Z",
+   "productId": "UP8103-PPSA21631_00-0349038686339467",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10008716,
+   "name": "Sniper Elite: Resistance PS4™ & PS5™",
+   "nameEn": "Sniper Elite: Resistance PS4™ & PS5™",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10008716",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1309/05d041f5216b1cd55a4587729534ce8ac8c557877b4d1483.png",
+   "genre": [
+    "SHOOTER",
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-01-30T14:00:00Z",
+   "productId": "UP4363-PPSA17232_00-SNIPERELITERES00",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 234823,
+   "name": "Tales of Arise - Beyond the Dawn Edition",
+   "nameEn": "Tales of Arise - Beyond the Dawn Edition",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/234823",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3011/b88f41716c66fb8c83437eb221fef51480bac2433ccdcfcd.png",
+   "genre": [
+    "ROLE_PLAYING_GAMES"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2023-09-19T22:00:00Z",
+   "productId": "EP0700-PPSA02745_00-BTDEDITION000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10010195,
+   "name": "Tales of the Shire: A The Lord of The Rings™ Game",
+   "nameEn": "Tales of the Shire: A The Lord of The Rings™ Game",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10010195",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1510/a9ac2d9a816ad6af0df3b0fc8d3c9196e8343a7d1514c40e.png",
+   "genre": [
+    "SIMULATION",
+    "ROLE_PLAYING_GAMES"
+   ],
+   "ageRating": {
+    "description": "USK 0",
+    "name": "USK_0"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-07-29T16:00:00Z",
+   "productId": "EP4829-PPSA21219_00-TOTSGAME0000SIEE",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10008217,
+   "name": "The Alters",
+   "nameEn": "The Alters",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10008217",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png",
+   "genre": [
+    "ADVENTURE"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-06-13T12:00:00Z",
+   "productId": "EP4361-PPSA16033_00-0158231446437401",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10009390,
+   "name": "The Midnight Walk",
+   "nameEn": "The Midnight Walk",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10009390",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png",
+   "genre": [
+    "HORROR",
+    "ADVENTURE"
+   ],
+   "ageRating": {
+    "description": "USK 16",
+    "name": "USK_16"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2025-05-07T22:00:00Z",
+   "productId": "EP2907-PPSA24864_00-0657719756865376",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10007968,
+   "name": "Trepang2",
+   "nameEn": "Trepang2",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10007968",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png",
+   "genre": [
+    "SHOOTER"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS5"
+   ],
+   "releaseDate": "2023-10-01T22:00:00Z",
+   "productId": "EP4064-PPSA15349_00-TREPANG200000000",
+   "streamingSupported": true
+  }
+ ],
+ "plus-classics-list": [
+  {
+   "conceptId": 10011083,
+   "name": "FREEDOM WARS Remastered PS4 & PS5",
+   "nameEn": "FREEDOM WARS Remastered PS4 & PS5",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10011083",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/ac0710144bc0e2854c0ebc6c9544e0f415d1f7b590ef0826.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-01-09T23:00:00Z",
+   "productId": "JP0700-PPSA23221_00-MAINGAME00000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 202807,
+   "name": "METRO 2033 Redux",
+   "nameEn": "METRO 2033 Redux",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/202807",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/4c217e661408017edc10e775d9fd6c74d17246395e10b338.png",
+   "genre": [
+    "SHOOTER",
+    "ACTION",
+    "SHOOTER"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-10-29T16:00:00Z",
+   "productId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 226459,
+   "name": "METRO Last Light Redux",
+   "nameEn": "METRO Last Light Redux",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/226459",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/d0c2b40c5db44a73d3b3605fdd9a07f80df8fd33716a93c3.png",
+   "genre": [
+    "SHOOTER",
+    "ACTION",
+    "SHOOTER"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-10-29T16:00:00Z",
+   "productId": "EP4062-PPSA38240_00-METROLLR000PS5WW",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 202806,
+   "name": "METRO Redux",
+   "nameEn": "METRO Redux",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/202806",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2111/0280a6d70e309b7cb3509600a500b728ada3626192e19b74.png",
+   "genre": [
+    "SHOOTER",
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-10-29T16:00:00Z",
+   "productId": "EP4062-PPSA40654_00-METRORDXGEN9BDLE",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10015971,
+   "name": "Ratchet & Clank™",
+   "nameEn": "Ratchet & Clank™",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10015971",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/d18e704e7223b7a33c0b49812dc06cf9cd89d70e549a1cd8.png",
+   "genre": [
+    "ADVENTURE"
+   ],
+   "ageRating": {
+    "description": "USK 6",
+    "name": "USK_6"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-12-15T09:00:00Z",
+   "productId": "UP9000-PPSA31556_00-SCUS971990000000",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10012956,
+   "name": "RollerCoaster Tycoon 3 Complete Edition",
+   "nameEn": "RollerCoaster Tycoon 3 Complete Edition",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10012956",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1021/0522bca1e44b8f950f1372e99b0b85210f5996fc1adaa53d.png",
+   "genre": [
+    "STRATEGY",
+    "SIMULATION",
+    "CASUAL"
+   ],
+   "ageRating": {
+    "description": "USK 6",
+    "name": "USK_6"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-03-19T23:00:00Z",
+   "productId": "UP0182-PPSA26698_00-RCT3COMPLETE0001",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10013858,
+   "name": "Soul Reaver 2",
+   "nameEn": "Soul Reaver 2",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10013858",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0712/34a8ca5c16ad9bdaa0b364526a71862491bdb6952e6a067f.png",
+   "genre": [
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2026-11-17T09:00:00Z",
+   "productId": "UP8489-PPSA28003_00-0082415705264156",
+   "streamingSupported": true
+  },
+  {
+   "conceptId": 10012314,
+   "name": "Tetris® Forever",
+   "nameEn": "Tetris® Forever",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10012314",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/4afa6dcb1141e3ba19e4c048e1fe7024cbf17618cec83f0e.png",
+   "genre": [
+    "PUZZLE",
+    "ARCADE"
+   ],
+   "ageRating": {
+    "description": "USK 0",
+    "name": "USK_0"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2024-11-12T17:00:00Z",
+   "productId": "UP7818-PPSA25646_00-0489727546626150",
+   "streamingSupported": true
+  }
+ ],
+ "plus-monthly-games-list": [
+  {
+   "conceptId": 10007451,
+   "name": "Amnesia: The Bunker",
+   "nameEn": "Amnesia: The Bunker",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10007451",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+   "genre": [
+    "HORROR",
+    "HORROR",
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 18",
+    "name": "USK_18"
+   },
+   "device": [
+    "PS4"
+   ],
+   "releaseDate": "2023-06-06T07:00:00Z",
+   "productId": "EP1188-CUSA40995_00-AMNESIATHEBUNKER",
+   "streamingSupported": false
+  },
+  {
+   "conceptId": 217012,
+   "name": "DRAGON BALL XENOVERSE 2",
+   "nameEn": "DRAGON BALL XENOVERSE 2",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/217012",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+   "genre": [
+    "FIGHTING",
+    "CASUAL",
+    "ACTION"
+   ],
+   "ageRating": {
+    "description": "USK 12",
+    "name": "USK_12"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2024-05-23T22:00:00Z",
+   "productId": "EP0700-PPSA08586_00-DRAGONBALLXV2002",
+   "streamingSupported": false
+  },
+  {
+   "conceptId": 10009018,
+   "name": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+   "nameEn": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+   "conceptUrl": "https://store.playstation.com/de-de/concept/10009018",
+   "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+   "genre": [
+    "SPORTS"
+   ],
+   "ageRating": {
+    "description": "USK 6",
+    "name": "USK_6"
+   },
+   "device": [
+    "PS4",
+    "PS5"
+   ],
+   "releaseDate": "2025-07-07T22:00:00Z",
+   "productId": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+   "streamingSupported": false
+  }
+ ]
+}

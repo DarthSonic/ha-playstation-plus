@@ -1,0 +1,967 @@
+[
+ {
+  "id": "EP9000-PPSA21567_00-0000000000000000",
+  "name": "ASTRO BOT",
+  "npTitleId": "PPSA21567_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€69,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png"
+   }
+  ]
+ },
+ {
+  "id": "EB1794-PPSA29141_00-LEGOPARTYSIEE000",
+  "name": "LEGO® Party!",
+  "npTitleId": "PPSA29141_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€39,99",
+   "discountedPrice": "€23,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0417/05e19b0b168e706c9c23a24190c2ccc8ee08536fbe616047.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2217/9fc3bf3631e98ff7b5cc9c443f07d9a6c5ea6014e2dd3dc5.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png"
+   }
+  ]
+ },
+ {
+  "id": "JP0106-PPSA15972_00-DWORIGINSGAME000",
+  "name": "DYNASTY WARRIORS: ORIGINS",
+  "npTitleId": "PPSA15972_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€79,99",
+   "discountedPrice": "€55,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3101/498f8a7451867021ff94cda19adcbc4e8a5bc45b7a4c64d9.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3101/2ba9c1b910e2d5544ffa9d2dc648bf5c16008e4244e4b5f2.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4829-PPSA21219_00-TOTSGAME0000SIEE",
+  "name": "Tales of the Shire: Ein „Der Herr der Ringe™“-Spiel ",
+  "npTitleId": "PPSA21219_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€34,99",
+   "discountedPrice": "€17,49",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0819/223bb57396cf0e8b208502a52ae3272f6ac2525673ceeb45.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1510/a9ac2d9a816ad6af0df3b0fc8d3c9196e8343a7d1514c40e.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4361-PPSA16033_00-0158231446437401",
+  "name": "The Alters",
+  "npTitleId": "PPSA16033_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€34,99",
+   "discountedPrice": "€15,74",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/2509/934f66f556329c34c89c3ab87e48f6e26c51924314b20326.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0515/a8a9a68f3b1f383a767403022346143ae9c15a2429bfad23.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png"
+   }
+  ]
+ },
+ {
+  "id": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+  "name": "MARVEL Cosmic Invasion",
+  "npTitleId": "PPSA29629_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€29,99",
+   "discountedPrice": "€17,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0617/5b020db3c728ae9969d86968300e2c6cafe4703d117a1216.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/28046b53e0fb82d04eb46fa094268c0efabc406efc876104.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/648c89c91487344cf685fd87f288f04b3feaedf1bec79293.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png"
+   }
+  ]
+ },
+ {
+  "id": "EP0006-CUSA19515_00-METR000000000000",
+  "name": "Mass Effect™ Legendary Edition",
+  "npTitleId": "CUSA19515_00",
+  "platforms": [
+   "PS4"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€6,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2517/uPF5PSCML4uAxIKPNQ4OBZTN.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2517/xK2b8gY5A5oyYlc1pnUUVEm5.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4064-PPSA02421_00-4832440202735862",
+  "name": "Hell Let Loose",
+  "npTitleId": "PPSA02421_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€49,99",
+   "discountedPrice": "€49,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2317/e21bc8f369a1edeea998a51be7f4e078ca6f7694050fb23b.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/5729a77494226fad27d963f8905491ffd0ea71a91b16eb9a.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png"
+   }
+  ]
+ },
+ {
+  "id": "JP9000-PPSA02015_00-DS2OTB0000000001",
+  "name": "DEATH STRANDING 2: ON THE BEACH",
+  "npTitleId": "PPSA02015_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€79,99",
+   "discountedPrice": "€79,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0316/b185e1dc1fd590949ec81e38a0a1269a8285968fa5009c96.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2711/cbc6c3135660ec68eacc766959a766b36d7ce3fa6010ca88.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4356-PPSA32557_00-MOTOGP26FULLGAME",
+  "name": "MotoGP™26",
+  "npTitleId": "PPSA32557_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€27,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/572496c82d7dc1e05a996471bcc4b60b60a676c400180f13.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/63c358a42759630f3e538ab47f622bc1879b092241d016e3.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/0e4420c37838b48852c02b3c91fbb8ff4da3e749643b2ca8.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/bb1ac61cfe78e0f00e4ee4b3112050f93d6978a150c59cda.png"
+   }
+  ]
+ },
+ {
+  "id": "UP4363-PPSA15493_00-ATOMFALLBASEGAME",
+  "name": "Atomfall PS4™ & PS5™",
+  "npTitleId": "PPSA15493_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€59,99",
+   "discountedPrice": "€59,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/174f0d5b2e4626e9391be4ed2e957138ad80fff42878a283.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/8a0be895d1941040a5ba7ee93c9c55ba14b2a1e3d899ba93.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/b2ee4642335bdc52702636666f5dd4af74a50ea71987f7c9.png"
+   }
+  ]
+ },
+ {
+  "id": "EP0082-PPSA20613_00-00000000000000EU",
+  "name": "DRAGON QUEST III HD-2D Remake",
+  "npTitleId": "PPSA20613_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€69,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/bcaca606d558dd5c47ee2602728ec451cef5d29cd57e0dae.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4064-PPSA15349_00-TREPANG200000000",
+  "name": "Trepang2",
+  "npTitleId": "PPSA15349_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€29,99",
+   "discountedPrice": "€29,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2409/8dc8d3b4dee625cf289447d2868eb3819ae5d623575fb02a.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2113/8fee40858b32fd773a0e83a61ea5b7e3f0263d63312cd1bf.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png"
+   }
+  ]
+ },
+ {
+  "id": "JP0177-PPSA24478_00-MAINGAME00000000",
+  "name": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+  "npTitleId": "PPSA24478_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€59,99",
+   "discountedPrice": "€11,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/e65c8351ddf9dd948059ebcd87fe350adbae6dd3c609c3da.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1801/ae6245b25fd3adffb9c4fd9e59d2284baf13029beea44763.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png"
+   }
+  ]
+ },
+ {
+  "id": "EP6665-PPSA28053_00-C260000000000000",
+  "name": "Cricket 26 - The Official Game of the Ashes",
+  "npTitleId": "PPSA28053_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€59,99",
+   "discountedPrice": "€35,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/d275fd9c5311460b5b5089defba55afa94b3b48409770fed.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/92786a2ae68c12dc1f6e4d3d507c610690a7da87f49be498.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/87df4a65243a51b7590327b65076a7c11a3d500a30b2e6ef.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/eade5a7a3e4292d77b5c60771f68c45870f8b6c33058c74b.png"
+   }
+  ]
+ },
+ {
+  "id": "UP3643-PPSA36332_00-0420289286760563",
+  "name": "Mycopunk",
+  "npTitleId": "PPSA36332_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€14,99",
+   "discountedPrice": "€14,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1321/eda60051df5e91ca60da9a960d6246b3e96eba61fa1f6905.png"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1321/bc18b1e784960de523a1404b4966aedf0cb5bc832ab0a009.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1321/6dafd54c5f7bff9737d2b0c462a8e0852f645571418a3163.png"
+   }
+  ]
+ },
+ {
+  "id": "EP1001-PPSA14299_00-00000NEROPS5SIEE",
+  "name": "Mafia: The Old Country",
+  "npTitleId": "PPSA14299_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€49,99",
+   "discountedPrice": "€29,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3cf64d8f9fc13704c8fa7504747a7b2833b0859a7b1d158e.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/a625fb3c2a502faa490d2ab220fdbdd41f33a77dc41d328c.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/06f677b905f8794395b855a0de3e9fcb42b567e78c50aaed.png"
+   }
+  ]
+ },
+ {
+  "id": "EP9000-PPSA01521_00-FORBIDDENWESTPS5",
+  "name": "Horizon Forbidden West™",
+  "npTitleId": "PPSA01521_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€59,99",
+   "discountedPrice": "€39,59",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0111/6jI8cuUqria3ezbmgwS3y3Fz.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/SqRcyLjZbpK26ej6TnWf43xp.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/9v9q3P2LuokLyI0Tsp4hHq9G.png"
+   }
+  ]
+ },
+ {
+  "id": "UP8103-PPSA21631_00-0349038686339467",
+  "name": "Poppy Playtime: Kapitel 2",
+  "npTitleId": "PPSA21631_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€8,99",
+   "discountedPrice": "€5,39",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1014/a9245ef1e4be19964ee2596123f532c3919bbdff3636b41d.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/e7f0613cb56aee4ab462a2066f4771653fd1c7f18e7e1a24.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/7981c9f8f122ac08d5febb8b883578b895300f8248f8cb1a.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4356-PPSA20435_00-SUPERCROSS25GAME",
+  "name": "Monster Energy Supercross 25 - The Official Video Game",
+  "npTitleId": "PPSA20435_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€13,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1409/8fbddb4af68d5051abe90c44a13e1b05ccc8c72f26dfb65f.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1409/5712a5bf5be9335025c54416cea842fb7feb9b88e1df7279.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1409/fa3f9b7d40c4b31a7247bf908a73e99391fe6c465926edd7.png"
+   }
+  ]
+ },
+ {
+  "id": "EP2907-PPSA24864_00-0657719756865376",
+  "name": "The Midnight Walk",
+  "npTitleId": "PPSA24864_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€29,99",
+   "discountedPrice": "€11,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0607/2b7c17207e2e6fd93205e2d6f005b1d75117a9c396f71818.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/2c3d585db6df70dda3c1b852ece659783aea274d1837259b.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png"
+   }
+  ]
+ },
+ {
+  "id": "EP0700-PPSA02745_00-BTDEDITION000000",
+  "name": "Tales of Arise - Beyond the Dawn Edition",
+  "npTitleId": "PPSA02745_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "GAME_BUNDLE",
+  "price": {
+   "basePrice": "€49,99",
+   "discountedPrice": "€49,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3011/593181033c1749cc49f5d0309b3fbed75fa6628db48063c0.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3011/84223488aa7f537a09919e8bb8cb7195d88ce19be8ff2bda.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/3011/b88f41716c66fb8c83437eb221fef51480bac2433ccdcfcd.png"
+   }
+  ]
+ },
+ {
+  "id": "EP9000-CUSA24705_00-FORBIDDENWESTPS4",
+  "name": "Horizon Forbidden West™",
+  "npTitleId": "CUSA24705_00",
+  "platforms": [
+   "PS4"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€49,99",
+   "discountedPrice": "€29,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0111/6jI8cuUqria3ezbmgwS3y3Fz.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/SqRcyLjZbpK26ej6TnWf43xp.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/9v9q3P2LuokLyI0Tsp4hHq9G.png"
+   }
+  ]
+ },
+ {
+  "id": "UP8103-CUSA47693_00-0734550977773698",
+  "name": "Poppy Playtime: Kapitel 2",
+  "npTitleId": "CUSA47693_00",
+  "platforms": [
+   "PS4"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€8,99",
+   "discountedPrice": "€5,39",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1014/a9245ef1e4be19964ee2596123f532c3919bbdff3636b41d.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/e7f0613cb56aee4ab462a2066f4771653fd1c7f18e7e1a24.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/7981c9f8f122ac08d5febb8b883578b895300f8248f8cb1a.png"
+   }
+  ]
+ },
+ {
+  "id": "UP4363-PPSA17232_00-SNIPERELITERES00",
+  "name": "Sniper Elite: Resistance PS4™ & PS5™",
+  "npTitleId": "PPSA17232_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€59,99",
+   "discountedPrice": "€59,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2414/32f5f254d0407e3cbd72786e503f44fc1bd1efb8e7aefb82.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1309/b026676dfa9d7639fef041a9f0ed4c6d076e2ad3647eae1c.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1309/05d041f5216b1cd55a4587729534ce8ac8c557877b4d1483.png"
+   }
+  ]
+ },
+ {
+  "id": "EP1003-PPSA30933_00-PROJECTSYMES0000",
+  "name": "Fallout 76 PS4 & PS5",
+  "npTitleId": "PPSA30933_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€39,99",
+   "discountedPrice": "€39,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/206b83f10f2a67f4b05c322e0cd09485519a4e0c16c1273b.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/a5d271f46383d70c37c22bb03e0d9cc0cb6d2f3ba0851269.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/2544202c673cb0b1a16aee6dd966bf44df2a79b0c96419a5.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png"
+   }
+  ]
+ },
+ {
+  "id": "EP8293-PPSA20591_00-0571511008440793",
+  "name": "Poppy Playtime: Kapitel 1",
+  "npTitleId": "PPSA20591_00",
+  "platforms": [
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€4,49",
+   "discountedPrice": "€0,89",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2715/b1c4c77bdb01cf093f2b57fe662a8c1e4f45c79603549512.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2416/67f5b83f1c7e842f9e27953181ec7bc4f50a81324fbf5147.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2416/f4c095be7b000a29b298dda4b8a1c28f472466b25f44f1f7.png"
+   }
+  ]
+ },
+ {
+  "id": "EP8293-CUSA46876_00-0762588869730386",
+  "name": "Poppy Playtime: Kapitel 1",
+  "npTitleId": "CUSA46876_00",
+  "platforms": [
+   "PS4"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€4,49",
+   "discountedPrice": "€0,89",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2715/b1c4c77bdb01cf093f2b57fe662a8c1e4f45c79603549512.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2416/67f5b83f1c7e842f9e27953181ec7bc4f50a81324fbf5147.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2416/f4c095be7b000a29b298dda4b8a1c28f472466b25f44f1f7.png"
+   }
+  ]
+ },
+ {
+  "id": "EP9000-PPSA08330_00-GOWRAGNAROK00000",
+  "name": "God of War Ragnarök",
+  "npTitleId": "PPSA08330_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€79,99",
+   "discountedPrice": "€39,99",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/a82f57bddecb4a0baf03f42834dffd3991a682570a519718.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1f4bf1ee42276b3841e71ebb812510493ce78bfc307d3296.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/b69c06fb108299866057126b0d3a0530bdf96a39d2ce1cb9.png"
+   }
+  ]
+ },
+ {
+  "id": "EP9000-CUSA34386_00-GOWRAGNAROK00000",
+  "name": "God of War Ragnarök",
+  "npTitleId": "CUSA34386_00",
+  "platforms": [
+   "PS4"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€69,99",
+   "discountedPrice": "€29,39",
+   "isFree": false,
+   "upsellText": "Extra"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/a82f57bddecb4a0baf03f42834dffd3991a682570a519718.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1f4bf1ee42276b3841e71ebb812510493ce78bfc307d3296.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/b69c06fb108299866057126b0d3a0530bdf96a39d2ce1cb9.png"
+   }
+  ]
+ }
+]

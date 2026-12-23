@@ -2,11 +2,18 @@
 
 from __future__ import annotations
 
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import DOMAIN
+from .const import DOMAIN, NEWS_KEY
 from .coordinator import PlaystationPlusCoordinator
+
+
+def news_entity_id(hass: HomeAssistant, entry_id: str) -> str | None:
+    """The entity id of the news, as the user may have renamed it."""
+    return er.async_get(hass).async_get_entity_id("event", DOMAIN, f"{entry_id}_{NEWS_KEY}")
 
 
 class PlaystationPlusEntity(CoordinatorEntity[PlaystationPlusCoordinator]):
@@ -24,5 +31,7 @@ class PlaystationPlusEntity(CoordinatorEntity[PlaystationPlusCoordinator]):
             identifiers={(DOMAIN, entry_id)},
             name=coordinator.config_entry.title,
             entry_type=DeviceEntryType.SERVICE,
-            manufacturer="PlayStation Plus",
+            manufacturer="Sony Interactive Entertainment",
+            model=coordinator.region,
+            configuration_url="https://www.playstation.com/ps-plus/",
         )

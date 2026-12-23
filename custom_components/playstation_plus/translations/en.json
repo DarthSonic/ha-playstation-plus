@@ -2,35 +2,190 @@
   "config": {
     "step": {
       "user": {
-        "description": "Sets up PlayStation Plus. The integration reads PlayStation Plus."
+        "title": "PlayStation Plus",
+        "description": "Choose your PlayStation Store and your plan. No account is needed.",
+        "data": {
+          "region": "Store (language and country)",
+          "tier": "Your plan"
+        },
+        "data_description": {
+          "region": "For example en-GB or de-DE. Titles, prices and the games on offer depend on it. If your country is missing, type it in the same form.",
+          "tier": "Essential shows the monthly games, Extra adds the Game Catalog, Premium also the classics. You can change it later in the options."
+        }
       }
     },
     "error": {
-      "cannot_connect": "PlayStation Plus cannot be reached. Try again later."
-    },
-    "abort": {
-      "single_instance_allowed": "PlayStation Plus is already set up."
+      "cannot_connect": "The PlayStation Store could not be reached. Try again later.",
+      "query_changed": "The PlayStation Store has changed how it answers. The integration needs an update.",
+      "no_catalog": "This store has no PlayStation Plus catalog.",
+      "invalid_region": "Type language and country, for example en-GB."
     }
   },
   "options": {
     "step": {
       "init": {
+        "title": "PlayStation Plus options",
         "data": {
-          "scan_interval": "Update interval"
+          "tier": "Your plan",
+          "window_weeks": "New games of the last weeks",
+          "scan_interval": "Check every"
         },
         "data_description": {
-          "scan_interval": "Minutes between two updates."
+          "tier": "Essential shows the monthly games, Extra adds the Game Catalog, Premium also the classics.",
+          "window_weeks": "How long a game counts as new, or as removed.",
+          "scan_interval": "Hours between two checks. The Game Catalog changes about once a month."
         }
       }
     }
   },
+  "selector": {
+    "tier": {
+      "options": {
+        "essential": "Essential: monthly games",
+        "extra": "Extra: monthly games and Game Catalog",
+        "premium": "Premium: monthly games, Game Catalog and classics"
+      }
+    }
+  },
   "entity": {
-    "sensor": {
-      "count": {
-        "name": "Count",
+    "calendar": {
+      "calendar": {
+        "name": "Schedule"
+      }
+    },
+    "event": {
+      "news": {
+        "name": "News",
         "state_attributes": {
-          "items": {
-            "name": "Items"
+          "event_type": {
+            "state": {
+              "monthly": "Monthly games",
+              "added": "Added",
+              "announced": "Announced",
+              "removed": "Removed",
+              "deadline": "Claim reminder",
+              "watchlist": "Watchlist"
+            }
+          },
+          "count": {
+            "name": "Count"
+          },
+          "titles": {
+            "name": "Titles"
+          },
+          "games": {
+            "name": "Games"
+          },
+          "stage": {
+            "name": "Stage",
+            "state": {
+              "announced": "Announced",
+              "arrived": "Arrived",
+              "removed": "Removed"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "deadline_days": {
+        "name": "Claim reminder: days before"
+      }
+    },
+    "todo": {
+      "watchlist": {
+        "name": "Watchlist"
+      }
+    },
+    "sensor": {
+      "monthly_games": {
+        "name": "Monthly games",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "games": {
+            "name": "Games"
+          }
+        }
+      },
+      "claim_deadline": {
+        "name": "Claim deadline",
+        "state_attributes": {
+          "days_left": {
+            "name": "Days left"
+          },
+          "estimated": {
+            "name": "Estimated"
+          },
+          "titles": {
+            "name": "Titles"
+          }
+        }
+      },
+      "new_games": {
+        "name": "New games",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "games": {
+            "name": "Games"
+          },
+          "window_weeks": {
+            "name": "Weeks"
+          }
+        }
+      },
+      "coming_soon": {
+        "name": "Coming soon",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "games": {
+            "name": "Games"
+          }
+        }
+      },
+      "next_arrival": {
+        "name": "Next arrival",
+        "state_attributes": {
+          "titles": {
+            "name": "Titles"
+          },
+          "image": {
+            "name": "Picture"
+          },
+          "url": {
+            "name": "Link"
+          }
+        }
+      },
+      "removed_games": {
+        "name": "Removed games",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "games": {
+            "name": "Games"
+          },
+          "window_weeks": {
+            "name": "Weeks"
+          }
+        }
+      },
+      "catalog_size": {
+        "name": "Catalog size",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "game_catalog": {
+            "name": "Game Catalog"
+          },
+          "classics": {
+            "name": "Classics"
+          }
+        }
+      },
+      "watchlist": {
+        "name": "Watched games",
+        "unit_of_measurement": "games",
+        "state_attributes": {
+          "games": {
+            "name": "Games"
           }
         }
       }
@@ -39,6 +194,24 @@
   "exceptions": {
     "cannot_connect": {
       "message": "PlayStation Plus could not be read: {error}"
+    },
+    "query_changed": {
+      "message": "The PlayStation Store no longer knows a query of this integration. Look for an update of the integration. ({error})"
+    },
+    "watch_ambiguous": {
+      "message": "Several games fit \"{title}\": {matches}. Type the title in full."
+    },
+    "watch_no_title": {
+      "message": "Type the title of a game."
+    },
+    "watch_watchlist_full": {
+      "message": "The watchlist is full. Take games off it first."
+    },
+    "watch_unknown_game": {
+      "message": "This game is not known anymore."
+    },
+    "watch_rename": {
+      "message": "The title of a watched game cannot be changed."
     }
   }
 }

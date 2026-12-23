@@ -1,0 +1,460 @@
+blueprint:
+  name: PlayStation Plus – news notification
+  description: >-
+    Sends a notification when there are new monthly games, when the last day to claim them
+    comes near, and when games join the Game Catalog or the Classics Catalog, are announced
+    or were removed. Games on your watchlist get a message of their own. It listens to the
+    "News" entity of the **PlayStation Plus** integration.
+
+
+    Choose any mix of targets: notify entities, Companion app devices (with cover image and
+    link), notify actions by name (for example Alexa Media, LG webOS TV, Fire TV),
+    text-to-speech on media players, a persistent notification, or your own actions. Every
+    target is optional.
+  domain: automation
+  author: DarthSonic
+  source_url: https://github.com/DarthSonic/ha-playstation-plus/blob/main/blueprints/automation/playstation_plus/playstation_plus_news.yaml
+  homeassistant:
+    min_version: "2026.11.0"
+  input:
+    source:
+      name: What to report
+      icon: mdi:sony-playstation
+      input:
+        event_entity:
+          name: PlayStation Plus news entity
+          selector:
+            entity:
+              filter:
+                - integration: playstation_plus
+                  domain: event
+        event_types:
+          name: Kinds of news
+          default:
+            - monthly
+            - deadline
+            - added
+          selector:
+            select:
+              multiple: true
+              options:
+                - label: New monthly games
+                  value: monthly
+                - label: Reminder to claim the monthly games
+                  value: deadline
+                - label: Added to a catalog
+                  value: added
+                - label: Announced (coming soon)
+                  value: announced
+                - label: Removed from a catalog
+                  value: removed
+        watchlist:
+          name: Games on your watchlist
+          description: >-
+            A message when a watched game is announced, arrives or is removed. Watch games in
+            the PlayStation Plus dashboard, or add a title to the to-do list "Watchlist".
+          default: true
+          selector:
+            boolean: {}
+        language:
+          name: Language of the notification
+          default: en
+          selector:
+            select:
+              options:
+                - label: English
+                  value: en
+                - label: Deutsch
+                  value: de
+                - label: Français
+                  value: fr
+                - label: Español
+                  value: es
+                - label: Italiano
+                  value: it
+        max_titles:
+          name: Most game titles in one notification
+          default: 5
+          selector:
+            number:
+              min: 1
+              max: 20
+              mode: box
+    targets:
+      name: Where to send it
+      icon: mdi:bell-ring-outline
+      input:
+        notify_entities:
+          name: Notify entities
+          description: Newer integrations offer notify entities (notify.* in the entity list).
+          default: []
+          selector:
+            entity:
+              filter:
+                - domain: notify
+              multiple: true
+        mobile_devices:
+          name: Companion app devices
+          description: Phones and tablets with the Home Assistant app; with cover image and link.
+          default: []
+          selector:
+            device:
+              filter:
+                - integration: mobile_app
+              multiple: true
+        notify_services:
+          name: Notify actions by name
+          description: >-
+            Names of notify actions without "notify.", for example
+            lg_webos_tv_living_room or alexa_media_kitchen_echo. They get the full text.
+          default: []
+          selector:
+            select:
+              options: []
+              multiple: true
+              custom_value: true
+        speak_services:
+          name: Notify actions that read aloud
+          description: >-
+            Notify actions of speakers, for example alexa_media_kitchen_echo. They get a short
+            text made for listening.
+          default: []
+          selector:
+            select:
+              options: []
+              multiple: true
+              custom_value: true
+        speak_data:
+          name: Extra data for the read-aloud actions
+          description: >-
+            Sent as "data" with each read-aloud action. Alexa Media needs type tts or announce;
+            empty it for services that take no extra data.
+          default:
+            type: tts
+          selector:
+            object: {}
+        tts_entity:
+          name: Text-to-speech engine
+          description: Leave empty for no speech.
+          default: ""
+          selector:
+            entity:
+              filter:
+                - domain: tts
+        tts_media_players:
+          name: Speakers for text-to-speech
+          default: []
+          selector:
+            entity:
+              filter:
+                - domain: media_player
+              multiple: true
+        persistent:
+          name: Persistent notification in Home Assistant
+          default: false
+          selector:
+            boolean: {}
+    advanced:
+      name: More options
+      icon: mdi:cog-outline
+      collapsed: true
+      input:
+        with_image:
+          name: Cover image in Companion app notifications
+          default: true
+          selector:
+            boolean: {}
+        mobile_channel:
+          name: Android notification channel
+          default: PlayStation Plus
+          selector:
+            text: {}
+        extra_conditions:
+          name: Only when
+          description: For example only when someone is home, or not at night.
+          default: []
+          selector:
+            condition: {}
+        extra_actions:
+          name: Your own actions
+          description: >-
+            Run after the notifications. Variables: title, message, message_short, games
+            (list of dicts with title, url, image, catalog, date, until, genres, rating),
+            image, url, event_type (monthly, deadline, added, announced, removed or
+            watchlist) and stage (for watchlist: announced, arrived or removed).
+          default: []
+          selector:
+            action: {}
+
+mode: queued
+max: 10
+
+triggers:
+  - trigger: event.received
+    target:
+      entity_id: !input event_entity
+    options:
+      # All kinds; the condition below picks. A trigger with an empty list is no valid one.
+      event_type: [monthly, deadline, added, announced, removed]
+  - trigger: event.received
+    enabled: !input watchlist
+    target:
+      entity_id: !input event_entity
+    options:
+      event_type: watchlist
+
+variables:
+  event_types: !input event_types
+  language: !input language
+  max_titles: !input max_titles
+  notify_entities: !input notify_entities
+  mobile_devices: !input mobile_devices
+  notify_services: !input notify_services
+  speak_services: !input speak_services
+  speak_data: !input speak_data
+  tts_entity: !input tts_entity
+  tts_media_players: !input tts_media_players
+  persistent: !input persistent
+  with_image: !input with_image
+  mobile_channel: !input mobile_channel
+  # Run by hand (Run action in the automation editor): send a test message instead.
+  is_test: "{{ trigger is not defined or trigger.to_state is not defined or trigger.to_state is none }}"
+  event_type: "{{ 'test' if is_test else trigger.to_state.attributes.event_type }}"
+  # Why a watched game is reported: announced, arrived or removed.
+  stage: "{{ '' if is_test else trigger.to_state.attributes.stage | default('', true) }}"
+  kind: "{{ 'watchlist_' ~ stage if event_type == 'watchlist' else event_type }}"
+  games: "{{ [] if is_test else trigger.to_state.attributes.games | default([], true) }}"
+  texts: >-
+    {%- set all = {
+      'en': {
+        'monthly': 'New PlayStation Plus monthly games',
+        'deadline': 'Claim the PlayStation Plus monthly games',
+        'added': 'New on PlayStation Plus',
+        'announced': 'Coming to PlayStation Plus',
+        'removed': 'Gone from PlayStation Plus',
+        'watchlist_announced': 'Watchlist: coming to PlayStation Plus',
+        'watchlist_arrived': 'Watchlist: now on PlayStation Plus',
+        'watchlist_removed': 'Watchlist: gone from PlayStation Plus',
+        'test': 'PlayStation Plus notification test',
+        'test_message': 'News about PlayStation Plus games will arrive here.',
+        'until': 'until',
+        'and': 'and',
+        'more': 'and {n} more',
+        'date': '%b %d',
+        'days_left': '{n} days left',
+        'one_day_left': '1 day left',
+        'last_day': 'last day'
+      },
+      'de': {
+        'monthly': 'Neue Monatsspiele bei PlayStation Plus',
+        'deadline': 'Monatsspiele von PlayStation Plus sichern',
+        'added': 'Neu bei PlayStation Plus',
+        'announced': 'Bald bei PlayStation Plus',
+        'removed': 'Nicht mehr bei PlayStation Plus',
+        'watchlist_announced': 'Merkliste: kommt zu PlayStation Plus',
+        'watchlist_arrived': 'Merkliste: jetzt bei PlayStation Plus',
+        'watchlist_removed': 'Merkliste: nicht mehr bei PlayStation Plus',
+        'test': 'Test der PlayStation-Plus-Benachrichtigung',
+        'test_message': 'Hier kommen die Meldungen zu PlayStation-Plus-Spielen an.',
+        'until': 'bis',
+        'and': 'und',
+        'more': 'und {n} weitere',
+        'date': '%d.%m.',
+        'days_left': 'noch {n} Tage',
+        'one_day_left': 'noch 1 Tag',
+        'last_day': 'letzter Tag'
+      },
+      'fr': {
+        'monthly': 'Nouveaux jeux mensuels PlayStation Plus',
+        'deadline': 'Récupérez les jeux mensuels PlayStation Plus',
+        'added': 'Nouveau sur PlayStation Plus',
+        'announced': 'Bientôt sur PlayStation Plus',
+        'removed': 'Retiré de PlayStation Plus',
+        'watchlist_announced': 'Liste de suivi : bientôt sur PlayStation Plus',
+        'watchlist_arrived': 'Liste de suivi : maintenant sur PlayStation Plus',
+        'watchlist_removed': 'Liste de suivi : retiré de PlayStation Plus',
+        'test': 'Test de la notification PlayStation Plus',
+        'test_message': 'Les nouveautés des jeux PlayStation Plus arriveront ici.',
+        'until': 'jusqu’au',
+        'and': 'et',
+        'more': 'et {n} autres',
+        'date': '%d/%m',
+        'days_left': 'encore {n} jours',
+        'one_day_left': 'encore 1 jour',
+        'last_day': 'dernier jour'
+      },
+      'es': {
+        'monthly': 'Nuevos juegos mensuales de PlayStation Plus',
+        'deadline': 'Consigue los juegos mensuales de PlayStation Plus',
+        'added': 'Nuevo en PlayStation Plus',
+        'announced': 'Próximamente en PlayStation Plus',
+        'removed': 'Ya no está en PlayStation Plus',
+        'watchlist_announced': 'Lista de seguimiento: llega a PlayStation Plus',
+        'watchlist_arrived': 'Lista de seguimiento: ya en PlayStation Plus',
+        'watchlist_removed': 'Lista de seguimiento: ya no está en PlayStation Plus',
+        'test': 'Prueba de la notificación de PlayStation Plus',
+        'test_message': 'Aquí llegarán las novedades de los juegos de PlayStation Plus.',
+        'until': 'hasta el',
+        'and': 'y',
+        'more': 'y {n} más',
+        'date': '%d/%m',
+        'days_left': 'quedan {n} días',
+        'one_day_left': 'queda 1 día',
+        'last_day': 'último día'
+      },
+      'it': {
+        'monthly': 'Nuovi giochi mensili di PlayStation Plus',
+        'deadline': 'Riscatta i giochi mensili di PlayStation Plus',
+        'added': 'Novità su PlayStation Plus',
+        'announced': 'Presto su PlayStation Plus',
+        'removed': 'Non più su PlayStation Plus',
+        'watchlist_announced': 'Giochi seguiti: in arrivo su PlayStation Plus',
+        'watchlist_arrived': 'Giochi seguiti: ora su PlayStation Plus',
+        'watchlist_removed': 'Giochi seguiti: non più su PlayStation Plus',
+        'test': 'Prova della notifica PlayStation Plus',
+        'test_message': 'Qui arriveranno le novità sui giochi di PlayStation Plus.',
+        'until': 'fino al',
+        'and': 'e',
+        'more': 'e altri {n}',
+        'date': '%d/%m',
+        'days_left': 'ancora {n} giorni',
+        'one_day_left': 'ancora 1 giorno',
+        'last_day': 'ultimo giorno'
+      }
+    } -%}
+    {{ all[language] if language in all else all['en'] }}
+  title: "{{ texts[kind] }}"
+  message: >-
+    {%- set ns = namespace(lines=[]) -%}
+    {%- for g in games[:max_titles | int] -%}
+      {%- set info = '' -%}
+      {%- if kind in ['announced', 'watchlist_announced'] and g.date is defined -%}
+        {%- set info = strptime(g.date, '%Y-%m-%d').strftime(texts.date) -%}
+      {%- elif kind in ['monthly', 'deadline'] and g.until is defined -%}
+        {%- set info = texts.until ~ ' ' ~ strptime(g.until, '%Y-%m-%d').strftime(texts.date) -%}
+        {%- if kind == 'deadline' -%}
+          {%- set left = g.days_left | int(0) -%}
+          {%- set info = info ~ ', ' ~ (texts.last_day if left <= 0 else texts.one_day_left
+              if left == 1 else texts.days_left | replace('{n}', left | string)) -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- set ns.lines = ns.lines + [g.title ~ (' (' ~ info ~ ')' if info else '')] -%}
+    {%- endfor -%}
+    {%- set rest = games | count - max_titles | int -%}
+    {%- if is_test -%}
+    {{ texts.test_message }}
+    {%- else -%}
+    {{ ns.lines | join(', ') }}{{ ' ' ~ texts.more | replace('{n}', rest | string) if rest > 0 else '' }}
+    {%- endif %}
+  message_short: >-
+    {%- set names = games[:max_titles | int] | map(attribute='title') | list -%}
+    {%- set spoken = names[:-1] | join(', ') ~ ' ' ~ texts['and'] ~ ' ' ~ names[-1]
+        if names | count > 1 else names | join('') -%}
+    {%- if is_test -%}
+    {{ texts.test }}. {{ texts.test_message }}
+    {%- else -%}
+    {{ title }}: {{ spoken }}.
+    {%- endif %}
+  image: "{{ games[0].image | default('', true) if games | count > 0 else '' }}"
+  url: >-
+    {{ games[0].url | default('https://www.playstation.com/ps-plus/', true) if games | count == 1
+    else 'https://www.playstation.com/ps-plus/' }}
+  # One notification per kind; a message about one watched game replaces the last about it.
+  tag: >-
+    playstation_plus_{{ event_type }}{{ '_' ~ games[0].id
+    if event_type == 'watchlist' and games | count == 1 else '' }}
+
+conditions:
+  - condition: template
+    value_template: >-
+      {{ is_test or (games | count > 0 and event_type in event_types + ['watchlist']) }}
+  - condition: and
+    conditions: !input extra_conditions
+
+actions:
+  - alias: Notify entities
+    if:
+      - condition: template
+        value_template: "{{ notify_entities | count > 0 }}"
+    then:
+      - action: notify.send_message
+        target:
+          entity_id: "{{ notify_entities }}"
+        data:
+          title: "{{ title }}"
+          message: "{{ message }}"
+        continue_on_error: true
+
+  - alias: Companion app devices
+    repeat:
+      for_each: "{{ mobile_devices }}"
+      sequence:
+        - action: "notify.mobile_app_{{ device_attr(repeat.item, 'name') | slugify }}"
+          data:
+            title: "{{ title }}"
+            message: "{{ message }}"
+            data: >-
+              {%- set extra = {
+                'url': url, 'clickAction': url, 'channel': mobile_channel,
+                'importance': 'high', 'group': 'playstation_plus', 'tag': tag
+              } -%}
+              {%- if with_image and image -%}
+                {%- set extra = dict(extra, image=image) -%}
+              {%- endif -%}
+              {{ extra }}
+          continue_on_error: true
+
+  - alias: Notify actions by name
+    repeat:
+      for_each: "{{ notify_services }}"
+      sequence:
+        - action: "notify.{{ repeat.item | replace('notify.', '') }}"
+          data:
+            title: "{{ title }}"
+            message: "{{ message }}"
+          continue_on_error: true
+
+  - alias: Notify actions that read aloud
+    repeat:
+      for_each: "{{ speak_services }}"
+      sequence:
+        - action: "notify.{{ repeat.item | replace('notify.', '') }}"
+          data:
+            message: "{{ message_short }}"
+            data: "{{ speak_data }}"
+          continue_on_error: true
+
+  - alias: Text-to-speech
+    if:
+      - condition: template
+        value_template: "{{ tts_entity not in ['', none] and tts_media_players | count > 0 }}"
+    then:
+      - action: tts.speak
+        target:
+          entity_id: "{{ tts_entity }}"
+        data:
+          media_player_entity_id: "{{ tts_media_players }}"
+          message: "{{ message_short }}"
+        continue_on_error: true
+
+  - alias: Persistent notification
+    if:
+      - condition: template
+        value_template: "{{ persistent }}"
+    then:
+      - action: persistent_notification.create
+        data:
+          title: "{{ title }}"
+          message: >-
+            {%- if is_test -%}
+            {{ message }}
+            {%- else -%}
+            {%- for g in games %}
+            - [{{ g.title | replace("&", "&amp;") | replace("<", "&lt;") | replace(">", "&gt;") | replace("[", "&#91;") | replace("]", "&#93;") }}]({{ g.url | default('https://www.playstation.com/ps-plus/', true) }})
+            {%- endfor %}
+            {%- endif %}
+          notification_id: "{{ tag }}"
+
+  - alias: Your own actions
+    choose: []
+    default: !input extra_actions

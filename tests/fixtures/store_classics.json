@@ -1,0 +1,276 @@
+[
+ {
+  "id": "UP9000-PPSA31556_00-SCUS971990000000",
+  "name": "Ratchet & Clank™",
+  "npTitleId": "PPSA31556_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€9,99",
+   "discountedPrice": "€9,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2523/ad1c324776226f015f8e27bfd28525daa3341cf7b63ea034.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/afa88466937eda24ba906bfa692400e24ed77e46b280420c.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/d18e704e7223b7a33c0b49812dc06cf9cd89d70e549a1cd8.png"
+   }
+  ]
+ },
+ {
+  "id": "UP7818-PPSA25646_00-0489727546626150",
+  "name": "Tetris® Forever",
+  "npTitleId": "PPSA25646_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€34,99",
+   "discountedPrice": "€15,74",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1512/0086cc14a848abdfe210add7fe820a6920e717711855f4ba.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/eb23082215d5fc7ac09d3f8c035c97d78211df493eecb101.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/4afa6dcb1141e3ba19e4c048e1fe7024cbf17618cec83f0e.png"
+   }
+  ]
+ },
+ {
+  "id": "JP0700-PPSA23221_00-MAINGAME00000000",
+  "name": "FREEDOM WARS Remastered PS4 & PS5",
+  "npTitleId": "PPSA23221_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€39,99",
+   "discountedPrice": "€9,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/47b2712867fa49f199e69668065986133ff3c79e622bae69.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/e3297f515fc25ae897c316b373a2ca3ccb9ddb60a1d511e7.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/ac0710144bc0e2854c0ebc6c9544e0f415d1f7b590ef0826.png"
+   }
+  ]
+ },
+ {
+  "id": "UP8489-PPSA28003_00-0082415705264156",
+  "name": "Soul Reaver 2",
+  "npTitleId": "PPSA28003_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€14,99",
+   "discountedPrice": "€14,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2007/87336d509c162c621987a94e432692473357b82803f6e58f.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0906/4d165cbd844db204adb4294f060b75378b0d1c5c6e77289d.png"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0712/34a8ca5c16ad9bdaa0b364526a71862491bdb6952e6a067f.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4062-PPSA40654_00-METRORDXGEN9BDLE",
+  "name": "METRO Redux",
+  "npTitleId": "PPSA40654_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "GAME_BUNDLE",
+  "price": {
+   "basePrice": "€29,99",
+   "discountedPrice": "€29,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2111/3b3b19b233c61d64729ee011708859ab5b564b5aea482577.png"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2111/9e75421dd3c41e442a60c5d179f568a82a971051f508ef9f.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2111/0280a6d70e309b7cb3509600a500b728ada3626192e19b74.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+  "name": "METRO 2033 Redux",
+  "npTitleId": "PPSA38292_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€19,99",
+   "discountedPrice": "€1,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/82feb257a22a77c248240a5156ad4f8f61aa96c1bc73d8da.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/60dd10c1417c9df1f218a4ed066dbbd8a4c02608bc088ef5.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/130f7c69f03b470735edd4c3ce1d3f1a4888009700d6b8d9.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/4c217e661408017edc10e775d9fd6c74d17246395e10b338.png"
+   }
+  ]
+ },
+ {
+  "id": "EP4062-PPSA38240_00-METROLLR000PS5WW",
+  "name": "METRO Last Light Redux",
+  "npTitleId": "PPSA38240_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€19,99",
+   "discountedPrice": "€1,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/606b4234caafd98b1099d76717f1957416a50123208a098d.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/54c22dcc698bd92c1555d54c808480a3c70afe1fbd6ba960.jpg"
+   },
+   {
+    "role": "SIXTEEN_BY_NINE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/d872be0f870ded7849f6d8eda04c2077f4bc9450d956e6e5.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/d0c2b40c5db44a73d3b3605fdd9a07f80df8fd33716a93c3.png"
+   }
+  ]
+ },
+ {
+  "id": "UP0182-PPSA26698_00-RCT3COMPLETE0001",
+  "name": "RollerCoaster Tycoon 3 Complete Edition",
+  "npTitleId": "PPSA26698_00",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "storeDisplayClassification": "FULL_GAME",
+  "price": {
+   "basePrice": "€29,99",
+   "discountedPrice": "€29,99",
+   "isFree": false,
+   "upsellText": "Premium"
+  },
+  "media": [
+   {
+    "role": "BACKGROUND",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1021/1378f1e35fd3de7df5f35f63b39fa5b0561c163811fa9cca.png"
+   },
+   {
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1021/852dde757d2319a4d6eaa29967f7cf742ad8474314a1158a.jpg"
+   },
+   {
+    "role": "MASTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1021/0522bca1e44b8f950f1372e99b0b85210f5996fc1adaa53d.png"
+   }
+  ]
+ }
+]

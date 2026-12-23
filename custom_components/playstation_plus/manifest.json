@@ -1,7 +1,18 @@
 {
   "domain": "playstation_plus",
   "name": "PlayStation Plus",
-  "codeowners": ["@DarthSonic"],
+  "after_dependencies": [
+    "automation",
+    "frontend",
+    "http",
+    "websocket_api"
+  ],
+  "categories": [
+    "media_entertainment.gaming"
+  ],
+  "codeowners": [
+    "@DarthSonic"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/DarthSonic/ha-playstation-plus",
   "integration_type": "service",

@@ -1,0 +1,203 @@
+{
+ "__typename": "Product",
+ "concept": {
+  "id": "10002684",
+  "media": [
+   {
+    "__typename": "Media",
+    "media": [
+     {
+      "__typename": "Media",
+      "role": null,
+      "type": "IMAGE",
+      "url": "https://image.api.playstation.com/vulcan/img/rnd/202409/0409/42af607f6419322f33c8dca2f24783ccd39b09a357109528.png"
+     }
+    ],
+    "role": "PREVIEW",
+    "type": "VIDEO",
+    "url": "https://vulcan.dl.playstation.net/img/rnd/202409/0409/8df9c7c8d470c58e793d4c4c25cd9625daef232ab0ed7025.mp4"
+   },
+   {
+    "__typename": "Media",
+    "media": [
+     {
+      "__typename": "Media",
+      "role": null,
+      "type": "IMAGE",
+      "url": "https://image.api.playstation.com/vulcan/img/rnd/202406/1717/e338746805da70e77aab4e9cb94822bbd7cd8f4f4be53bef.png"
+     }
+    ],
+    "role": "PREVIEW",
+    "type": "VIDEO",
+    "url": "https://vulcan.dl.playstation.net/img/rnd/202405/3117/d5a5df32009050861da5058967b33f2afa4f280c07a980c1.mp4"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "BACKGROUND_LAYER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/ae5bd5dc2ab0e6a4f8c1d2510cc50bb642f20980fd53f676.png"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "FOUR_BY_THREE_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/b6e09e3d30e86833cd6a83b55e46ac99d2f7626315faf65f.png"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "GAMEHUB_COVER_ART",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/80ecf657918558eeef8da3ee4cef326e4517d34e6c69d950.jpg"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "HERO_CHARACTER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8197029a1cce1123a02dec6afb08054e2a9076451b33e466.png"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "LOGO",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2523/5ad9f2928d33bcba38475e560667f8c9be51f466f06bebe2.png"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "PORTRAIT_BANNER",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "SCREENSHOT",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/147b69cc7115a326b753b6ddd0002959b9df57f9b65eeb71.jpg"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "SCREENSHOT",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/729ca560be7f771bd6f39c0151d49846bf8429ea2526920a.jpg"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "SCREENSHOT",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/8ad534e3c6bb5a337acd1bf87d5e0dbdd636b0b8dfa0be31.jpg"
+   },
+   {
+    "__typename": "Media",
+    "media": null,
+    "role": "SCREENSHOT",
+    "type": "IMAGE",
+    "url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/c2290be6eb386a3e652fdf3882f511b22b097a74121a05f5.jpg"
+   }
+  ],
+  "name": "ASTRO BOT"
+ },
+ "backwardsCompatibilityCategory": null,
+ "combinedLocalizedGenres": [
+  {
+   "__typename": "LocalizedGenreSubGenre",
+   "value": "Action"
+  }
+ ],
+ "compatibilityNotices": [
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "NO_OF_PLAYERS",
+   "value": "1"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "NO_OF_NETWORK_PLAYERS",
+   "value": "1"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "REMOTE_PLAY_SUPPORTED",
+   "value": "true"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "PS5_VIBRATION",
+   "value": "OPTIONAL"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "PS5_TRIGGER_EFFECT",
+   "value": "OPTIONAL"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "ONLINE_PLAY_MODE",
+   "value": "OPTIONAL"
+  },
+  {
+   "__typename": "CompatibilityNotice",
+   "type": "STREAMING_SUPPORTED",
+   "value": "ENABLED"
+  }
+ ],
+ "contentRating": {
+  "__typename": "ProductContentRating",
+  "authority": "USK",
+  "description": "USK 6",
+  "descriptors": [
+   {
+    "__typename": "ProductContentRatingDescriptor",
+    "description": "Comic-Gewalt",
+    "name": "USK_COMIC_VIOLENCE",
+    "url": null
+   },
+   {
+    "__typename": "ProductContentRatingDescriptor",
+    "description": "Handlungsdruck",
+    "name": "USK_PRESSURE_TO_ACT",
+    "url": null
+   }
+  ],
+  "interactiveElements": [],
+  "name": "USK_6",
+  "url": "https://image.api.playstation.com/grc/images/ratings/4k/usk/usk_6.png"
+ },
+ "descriptions": [
+  {
+   "type": "LONG",
+   "value": "Erste Zeile.<br/><br/>Zweite &amp; <b>dritte</b> Zeile."
+  }
+ ],
+ "edition": {
+  "__typename": "ProductEdition",
+  "features": [
+   "ASTRO BOT"
+  ],
+  "invariantName": "Standard Edition",
+  "name": "Standard Edition",
+  "ordering": 2,
+  "type": "STANDARD"
+ },
+ "id": "EP9000-PPSA21567_00-0000000000000000",
+ "invariantName": "ASTRO BOT",
+ "localizedStoreDisplayClassification": "Vollversion",
+ "name": "ASTRO BOT",
+ "npTitleId": "PPSA21567_00",
+ "platforms": [
+  "PS5"
+ ],
+ "publisherName": "Sony Interactive Entertainment",
+ "releaseDate": "2024-09-05T22:00:00Z",
+ "storeDisplayClassification": "FULL_GAME",
+ "subType": "FULL_GAME",
+ "topCategory": "GAME",
+ "type": "GAME"
+}

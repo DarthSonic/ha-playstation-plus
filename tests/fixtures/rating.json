@@ -1,0 +1,38 @@
+{
+ "__typename": "StarRating",
+ "averageRating": 4.76,
+ "averageRatingForDisplay": "4.76",
+ "ratingsDistribution": [
+  {
+   "__typename": "StarRatingCount",
+   "percentage": "90 %",
+   "percentageRaw": 90,
+   "rating": 5
+  },
+  {
+   "__typename": "StarRatingCount",
+   "percentage": "3 %",
+   "percentageRaw": 3,
+   "rating": 4
+  },
+  {
+   "__typename": "StarRatingCount",
+   "percentage": "3 %",
+   "percentageRaw": 3,
+   "rating": 3
+  },
+  {
+   "__typename": "StarRatingCount",
+   "percentage": "1 %",
+   "percentageRaw": 1,
+   "rating": 2
+  },
+  {
+   "__typename": "StarRatingCount",
+   "percentage": "3 %",
+   "percentageRaw": 3,
+   "rating": 1
+  }
+ ],
+ "totalRatingsCount": 82969
+}

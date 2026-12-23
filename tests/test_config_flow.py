@@ -2,51 +2,84 @@
 
 from __future__ import annotations
 
-from unittest.mock import AsyncMock
+from typing import Any
 
+import pytest
 from homeassistant.config_entries import SOURCE_USER
 from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResultType
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.playstation_plus.api import PlaystationPlusError
+from custom_components.playstation_plus.api import (
+    STORE_GAMES,
+    PlaystationPlusError,
+    PlaystationPlusQueryError,
+)
+from custom_components.playstation_plus.config_flow import clean_region, default_region
 from custom_components.playstation_plus.const import (
+    CONF_REGION,
     CONF_SCAN_INTERVAL,
-    DEFAULT_SCAN_INTERVAL,
+    CONF_TIER,
+    CONF_WINDOW_WEEKS,
     DOMAIN,
 )
 
-from .common import setup
+from .common import FakeSony, setup
+
+ANSWERS = {CONF_REGION: "de-DE", CONF_TIER: "extra"}
 
 
-async def start(hass: HomeAssistant) -> dict:
+async def start(hass: HomeAssistant) -> dict[str, Any]:
     """Open the config flow."""
     return await hass.config_entries.flow.async_init(DOMAIN, context={"source": SOURCE_USER})
 
 
-async def test_user_creates_entry(hass: HomeAssistant, status: AsyncMock) -> None:
-    """The service answers: an entry with the default options."""
+async def answer(hass: HomeAssistant, result: dict[str, Any], **changes: Any) -> dict[str, Any]:
+    """Fill in the form."""
+    done = await hass.config_entries.flow.async_configure(result["flow_id"], {**ANSWERS, **changes})
+    await hass.async_block_till_done(wait_background_tasks=True)
+    return done
+
+
+async def test_user_creates_entry(hass: HomeAssistant, sony: FakeSony) -> None:
+    """The store has a catalog: an entry with the plan and the default options."""
     result = await start(hass)
     assert result["type"] is FlowResultType.FORM
-    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
+    result = await answer(hass, result, **{CONF_REGION: "DE_de"})
     assert result["type"] is FlowResultType.CREATE_ENTRY
-    assert result["options"] == {CONF_SCAN_INTERVAL: DEFAULT_SCAN_INTERVAL}
+    assert result["title"] == "PlayStation Plus"
+    assert result["data"] == {CONF_REGION: "de-DE"}
+    assert result["options"] == {
+        CONF_TIER: "extra",
+        CONF_WINDOW_WEEKS: 5,
+        CONF_SCAN_INTERVAL: 6,
+    }
 
 
-async def test_user_error_then_success(hass: HomeAssistant, status: AsyncMock) -> None:
-    """An unreachable service shows on the form; the next try succeeds."""
-    status.side_effect = PlaystationPlusError("down")
-    result = await start(hass)
-    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
+@pytest.mark.parametrize(
+    ("catalog", "region", "errors"),
+    [
+        (PlaystationPlusError("down"), "de-DE", {"base": "cannot_connect"}),
+        (PlaystationPlusQueryError("gone"), "de-DE", {"base": "query_changed"}),
+        ([], "cs-CZ", {CONF_REGION: "no_catalog"}),
+        ([], "Germany", {CONF_REGION: "invalid_region"}),
+    ],
+)
+async def test_errors_then_success(
+    hass: HomeAssistant, sony: FakeSony, catalog: Any, region: str, errors: dict[str, str]
+) -> None:
+    """The form says what is wrong; the next try succeeds."""
+    good = sony.catalogs[STORE_GAMES]
+    sony.catalogs[STORE_GAMES] = catalog
+    result = await answer(hass, await start(hass), **{CONF_REGION: region})
     assert result["type"] is FlowResultType.FORM
-    assert result["errors"] == {"base": "cannot_connect"}
-
-    status.side_effect = None
-    result = await hass.config_entries.flow.async_configure(result["flow_id"], {})
+    assert result["errors"] == errors
+    sony.catalogs[STORE_GAMES] = good
+    result = await answer(hass, result)
     assert result["type"] is FlowResultType.CREATE_ENTRY
 
 
-async def test_single_entry(hass: HomeAssistant, status: AsyncMock, entry: MockConfigEntry) -> None:
+async def test_single_entry(hass: HomeAssistant, sony: FakeSony, entry: MockConfigEntry) -> None:
     """A second entry is refused (single_config_entry in the manifest)."""
     entry.add_to_hass(hass)
     result = await start(hass)
@@ -54,19 +87,51 @@ async def test_single_entry(hass: HomeAssistant, status: AsyncMock, entry: MockC
     assert result["reason"] == "single_instance_allowed"
 
 
-async def test_options_change_interval_and_reload(
-    hass: HomeAssistant, status: AsyncMock, entry: MockConfigEntry
+async def test_options_change_and_reload(
+    hass: HomeAssistant, sony: FakeSony, entry: MockConfigEntry
 ) -> None:
-    """The new interval is saved, and the entry reloads with it."""
+    """The options are saved, and the entry reloads with them."""
     await setup(hass, entry)
-    calls = status.await_count
+    before = entry.runtime_data
     result = await hass.config_entries.options.async_init(entry.entry_id)
     assert result["type"] is FlowResultType.FORM
-    result = await hass.config_entries.options.async_configure(
-        result["flow_id"], {CONF_SCAN_INTERVAL: 60}
-    )
-    await hass.async_block_till_done()
+    options = {CONF_TIER: "essential", CONF_WINDOW_WEEKS: 8, CONF_SCAN_INTERVAL: 12}
+    result = await hass.config_entries.options.async_configure(result["flow_id"], options)
+    await hass.async_block_till_done(wait_background_tasks=True)
     assert result["type"] is FlowResultType.CREATE_ENTRY
-    assert entry.options == {CONF_SCAN_INTERVAL: 60}
-    assert status.await_count == calls + 1, "the reload fetches again"
-    assert entry.runtime_data.update_interval.total_seconds() == 60 * 60
+    assert entry.options == options
+    assert entry.runtime_data is not before
+    assert entry.runtime_data.update_interval.total_seconds() == 12 * 3600
+    assert entry.runtime_data.catalogs == ["monthly"]
+
+
+@pytest.mark.parametrize(
+    ("typed", "region"),
+    [
+        ("de-de", "de-DE"),
+        (" EN_gb ", "en-GB"),
+        ("zh-hant-tw", "zh-Hant-TW"),
+        ("de", None),
+        ("de-DE/../x", None),
+        ("", None),
+    ],
+)
+def test_clean_region(typed: str, region: str | None) -> None:
+    """Typed regions in Sony's form; anything else never reaches a header."""
+    assert clean_region(typed) == region
+
+
+@pytest.mark.parametrize(
+    ("country", "language", "region"),
+    [
+        ("DE", "de", "de-DE"),
+        ("CH", "fr", "fr-CH"),
+        ("CH", "en", "de-CH"),
+        ("GB", "en-GB", "en-GB"),
+        ("CZ", "cs", "en-US"),
+        (None, None, "en-US"),
+    ],
+)
+def test_default_region(country: str | None, language: str | None, region: str) -> None:
+    """The form suggests the store of Home Assistant's country."""
+    assert default_region(country, language) == region

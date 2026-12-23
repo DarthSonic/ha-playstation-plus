@@ -2,35 +2,190 @@
   "config": {
     "step": {
       "user": {
-        "description": "Configura PlayStation Plus. La integración lee PlayStation Plus."
+        "title": "PlayStation Plus",
+        "description": "Elige tu PlayStation Store y tu suscripción. No hace falta ninguna cuenta.",
+        "data": {
+          "region": "Store (idioma y país)",
+          "tier": "Tu suscripción"
+        },
+        "data_description": {
+          "region": "Por ejemplo es-ES o es-MX. Los títulos, los precios y los juegos ofrecidos dependen de ello. Si falta tu país, escríbelo de la misma forma.",
+          "tier": "Essential muestra los juegos mensuales, Extra añade el catálogo de juegos y Premium también los clásicos. Puedes cambiarlo después en las opciones."
+        }
       }
     },
     "error": {
-      "cannot_connect": "No se puede conectar con PlayStation Plus. Inténtalo de nuevo más tarde."
-    },
-    "abort": {
-      "single_instance_allowed": "PlayStation Plus ya está configurado."
+      "cannot_connect": "No se puede acceder a PlayStation Store. Inténtalo más tarde.",
+      "query_changed": "PlayStation Store ya no responde como antes. La integración necesita una actualización.",
+      "no_catalog": "Esta Store no tiene catálogo de PlayStation Plus.",
+      "invalid_region": "Escribe el idioma y el país, por ejemplo es-ES."
     }
   },
   "options": {
     "step": {
       "init": {
+        "title": "Opciones de PlayStation Plus",
         "data": {
-          "scan_interval": "Intervalo de actualización"
+          "tier": "Tu suscripción",
+          "window_weeks": "Juegos nuevos de las últimas semanas",
+          "scan_interval": "Comprobar cada"
         },
         "data_description": {
-          "scan_interval": "Minutos entre dos actualizaciones."
+          "tier": "Essential muestra los juegos mensuales, Extra añade el catálogo de juegos y Premium también los clásicos.",
+          "window_weeks": "Durante cuánto tiempo un juego cuenta como nuevo o como retirado.",
+          "scan_interval": "Horas entre dos comprobaciones. El catálogo de juegos cambia más o menos una vez al mes."
         }
       }
     }
   },
+  "selector": {
+    "tier": {
+      "options": {
+        "essential": "Essential: juegos mensuales",
+        "extra": "Extra: juegos mensuales y catálogo de juegos",
+        "premium": "Premium: juegos mensuales, catálogo de juegos y clásicos"
+      }
+    }
+  },
   "entity": {
-    "sensor": {
-      "count": {
-        "name": "Número",
+    "calendar": {
+      "calendar": {
+        "name": "Calendario"
+      }
+    },
+    "event": {
+      "news": {
+        "name": "Novedades",
         "state_attributes": {
-          "items": {
-            "name": "Elementos"
+          "event_type": {
+            "state": {
+              "monthly": "Juegos mensuales",
+              "added": "Añadido",
+              "announced": "Anunciado",
+              "removed": "Retirado",
+              "deadline": "Aviso para conseguirlos",
+              "watchlist": "Lista de seguimiento"
+            }
+          },
+          "count": {
+            "name": "Cantidad"
+          },
+          "titles": {
+            "name": "Títulos"
+          },
+          "games": {
+            "name": "Juegos"
+          },
+          "stage": {
+            "name": "Motivo",
+            "state": {
+              "announced": "Anunciado",
+              "arrived": "Disponible",
+              "removed": "Retirado"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "deadline_days": {
+        "name": "Aviso para conseguirlos: días antes"
+      }
+    },
+    "todo": {
+      "watchlist": {
+        "name": "Lista de seguimiento"
+      }
+    },
+    "sensor": {
+      "monthly_games": {
+        "name": "Juegos mensuales",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "games": {
+            "name": "Juegos"
+          }
+        }
+      },
+      "claim_deadline": {
+        "name": "Fecha límite para conseguirlos",
+        "state_attributes": {
+          "days_left": {
+            "name": "Días restantes"
+          },
+          "estimated": {
+            "name": "Estimación"
+          },
+          "titles": {
+            "name": "Títulos"
+          }
+        }
+      },
+      "new_games": {
+        "name": "Juegos nuevos",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "games": {
+            "name": "Juegos"
+          },
+          "window_weeks": {
+            "name": "Semanas"
+          }
+        }
+      },
+      "coming_soon": {
+        "name": "Próximamente",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "games": {
+            "name": "Juegos"
+          }
+        }
+      },
+      "next_arrival": {
+        "name": "Próxima llegada",
+        "state_attributes": {
+          "titles": {
+            "name": "Títulos"
+          },
+          "image": {
+            "name": "Imagen"
+          },
+          "url": {
+            "name": "Enlace"
+          }
+        }
+      },
+      "removed_games": {
+        "name": "Juegos retirados",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "games": {
+            "name": "Juegos"
+          },
+          "window_weeks": {
+            "name": "Semanas"
+          }
+        }
+      },
+      "catalog_size": {
+        "name": "Tamaño del catálogo",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "game_catalog": {
+            "name": "Catálogo de juegos"
+          },
+          "classics": {
+            "name": "Clásicos"
+          }
+        }
+      },
+      "watchlist": {
+        "name": "Juegos en seguimiento",
+        "unit_of_measurement": "juegos",
+        "state_attributes": {
+          "games": {
+            "name": "Juegos"
           }
         }
       }
@@ -39,6 +194,24 @@
   "exceptions": {
     "cannot_connect": {
       "message": "No se ha podido leer PlayStation Plus: {error}"
+    },
+    "query_changed": {
+      "message": "PlayStation Store ya no reconoce una consulta de esta integración. Busca una actualización de la integración. ({error})"
+    },
+    "watch_ambiguous": {
+      "message": "Varios juegos coinciden con «{title}»: {matches}. Escribe el título completo."
+    },
+    "watch_no_title": {
+      "message": "Escribe el título de un juego."
+    },
+    "watch_watchlist_full": {
+      "message": "La lista de seguimiento está llena. Quita antes algún juego."
+    },
+    "watch_unknown_game": {
+      "message": "Este juego ya no se conoce."
+    },
+    "watch_rename": {
+      "message": "El título de un juego en seguimiento no se puede cambiar."
     }
   }
 }
