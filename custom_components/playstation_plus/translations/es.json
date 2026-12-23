@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Configura PlayStation Plus. La integración lee PlayStation Plus."
+      }
+    },
+    "error": {
+      "cannot_connect": "No se puede conectar con PlayStation Plus. Inténtalo de nuevo más tarde."
+    },
+    "abort": {
+      "single_instance_allowed": "PlayStation Plus ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Intervalo de actualización"
+        },
+        "data_description": {
+          "scan_interval": "Minutos entre dos actualizaciones."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "count": {
+        "name": "Número",
+        "state_attributes": {
+          "items": {
+            "name": "Elementos"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "No se ha podido leer PlayStation Plus: {error}"
+    }
+  }
+}

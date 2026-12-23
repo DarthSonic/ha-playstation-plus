@@ -1,0 +1,44 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sets up PlayStation Plus. The integration reads PlayStation Plus."
+      }
+    },
+    "error": {
+      "cannot_connect": "PlayStation Plus cannot be reached. Try again later."
+    },
+    "abort": {
+      "single_instance_allowed": "PlayStation Plus is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "scan_interval": "Minutes between two updates."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "count": {
+        "name": "Count",
+        "state_attributes": {
+          "items": {
+            "name": "Items"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "PlayStation Plus could not be read: {error}"
+    }
+  }
+}
