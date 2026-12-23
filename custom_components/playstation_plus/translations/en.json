@@ -19,6 +19,9 @@
       "query_changed": "The PlayStation Store has changed how it answers. The integration needs an update.",
       "no_catalog": "This store has no PlayStation Plus catalog.",
       "invalid_region": "Type language and country, for example en-GB."
+    },
+    "create_entry": {
+      "default": "**Reload Home Assistant in the browser once**, and close and reopen the app. Then the *PlayStation Plus* dashboard in the sidebar works. Pages that were open before the setup do not know it yet."
     }
   },
   "options": {

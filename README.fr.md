@@ -126,6 +126,9 @@ actions:
 *PlayStation Plus* apparaît dans la barre latérale dès que l'intégration est configurée. Un clic sur un jeu ouvre
 ses détails : captures, description, note et le bouton *Suivre*.
 
+Si *Timeout waiting for strategy element* s'affiche à la place, la page était déjà ouverte lors de la configuration,
+ou elle a été chargée pendant le démarrage de Home Assistant. Rechargez-la une fois ; fermez et rouvrez l'application.
+
 ![Les détails d'un jeu : captures d'écran, le bouton de suivi, note, abonnement, catalogue, plateforme, éditeur, classification, prix et description](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
 
 ![Sur un téléphone : la liste des jeux mensuels et des nouveaux jeux, et les détails d'un jeu sur tout l'écran](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)

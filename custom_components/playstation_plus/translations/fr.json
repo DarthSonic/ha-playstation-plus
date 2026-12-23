@@ -19,6 +19,9 @@
       "query_changed": "Le PlayStation Store ne répond plus comme avant. L’intégration a besoin d’une mise à jour.",
       "no_catalog": "Ce store n’a pas de catalogue PlayStation Plus.",
       "invalid_region": "Saisissez la langue et le pays, par exemple fr-FR."
+    },
+    "create_entry": {
+      "default": "**Rechargez une fois Home Assistant dans le navigateur** ; fermez et rouvrez l'application. Le tableau de bord *PlayStation Plus* de la barre latérale fonctionne alors. Les pages ouvertes avant la configuration ne le connaissent pas encore."
     }
   },
   "options": {

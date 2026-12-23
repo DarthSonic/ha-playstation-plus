@@ -125,6 +125,9 @@ actions:
 *PlayStation Plus* erscheint in der Seitenleiste, sobald die Integration eingerichtet ist. Ein Klick auf ein Spiel
 öffnet seine Details mit Screenshots, Beschreibung, Bewertung und dem Knopf *Merken*.
 
+Steht dort stattdessen *Timeout waiting for strategy element*, war die Seite beim Einrichten schon offen, oder sie
+wurde geladen, während Home Assistant noch startete. Lade sie einmal neu; die App schließt und öffnest du neu.
+
 ![Die Details eines Spiels: Screenshots, der Knopf zum Merken, Bewertung, Abo, Katalog, Plattform, Herausgeber, Altersfreigabe, Preis und Beschreibung](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
 
 ![Auf dem Handy: die Liste der Monatsspiele und neuen Spiele und die Details eines Spiels über den ganzen Bildschirm](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)

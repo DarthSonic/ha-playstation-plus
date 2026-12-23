@@ -19,6 +19,9 @@
       "query_changed": "PlayStation Store ya no responde como antes. La integración necesita una actualización.",
       "no_catalog": "Esta Store no tiene catálogo de PlayStation Plus.",
       "invalid_region": "Escribe el idioma y el país, por ejemplo es-ES."
+    },
+    "create_entry": {
+      "default": "**Recarga una vez Home Assistant en el navegador**; cierra la app y vuelve a abrirla. Entonces funciona el panel *PlayStation Plus* de la barra lateral. Las páginas abiertas antes de la configuración aún no lo conocen."
     }
   },
   "options": {

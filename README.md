@@ -123,6 +123,9 @@ actions:
 *PlayStation Plus* appears in the sidebar as soon as the integration is set up. A click on a game opens its
 details with screenshots, description, rating and the button *Watch*.
 
+If it says *Timeout waiting for strategy element* instead, the page was already open when the integration was
+set up, or it loaded while Home Assistant was still starting. Reload it once; close and reopen the app.
+
 ![The details of a game: screenshots, the Watch button, rating, plan, catalog, platform, publisher, age rating, price and description](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/details.jpg)
 
 ![On a phone: the list of monthly and new games, and the details of one game filling the screen](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/phone.jpg)
