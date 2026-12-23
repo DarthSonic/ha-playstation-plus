@@ -32,6 +32,8 @@ Requires Home Assistant 2026.11 or later.
 
 **Also on Xbox or PC?** [Xbox Game Pass for Home Assistant](https://github.com/DarthSonic/ha-game-pass) does the same for the games of Game Pass.
 
+**Is the Xbox network down?** [Xbox Status for Home Assistant](https://github.com/DarthSonic/ha-xbox-status) shows the status of every Xbox service and reports outages.
+
 ## Installation
 
 **Marketplace:** use the first button above, or open *Settings → Marketplace* and add

@@ -32,6 +32,8 @@ Richiede Home Assistant 2026.11 o successivo.
 
 **Giochi anche su Xbox o PC?** [Xbox Game Pass per Home Assistant](https://github.com/DarthSonic/ha-game-pass) fa lo stesso per i giochi del Game Pass.
 
+**La rete Xbox non funziona?** [Xbox Status per Home Assistant](https://github.com/DarthSonic/ha-xbox-status) mostra lo stato di tutti i servizi Xbox e segnala le interruzioni.
+
 ## Installazione
 
 **Marketplace:** usa il primo pulsante qui sopra, oppure apri *Impostazioni → Marketplace* e
