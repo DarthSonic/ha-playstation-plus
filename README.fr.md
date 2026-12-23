@@ -32,6 +32,8 @@ Nécessite Home Assistant 2026.11 ou plus récent.
 
 **Vous jouez aussi sur Xbox ou PC ?** [Xbox Game Pass pour Home Assistant](https://github.com/DarthSonic/ha-game-pass) fait la même chose pour les jeux du Game Pass.
 
+**Le PlayStation Network est en panne ?** [PSN Status pour Home Assistant](https://github.com/DarthSonic/ha-psn-status) affiche l'état de tous les services PSN et signale les pannes.
+
 **Le réseau Xbox est en panne ?** [Xbox Status pour Home Assistant](https://github.com/DarthSonic/ha-xbox-status) affiche l'état de tous les services Xbox et signale les pannes.
 
 ## Installation

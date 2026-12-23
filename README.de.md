@@ -32,6 +32,8 @@ Braucht Home Assistant 2026.11 oder neuer.
 
 **Auch auf Xbox oder PC unterwegs?** [Xbox Game Pass für Home Assistant](https://github.com/DarthSonic/ha-game-pass) macht dasselbe für die Spiele des Game Pass.
 
+**Ist das PlayStation Network gestört?** [PSN Status für Home Assistant](https://github.com/DarthSonic/ha-psn-status) zeigt den Status aller PSN-Dienste und meldet Störungen.
+
 **Ist das Xbox-Netzwerk gestört?** [Xbox Status für Home Assistant](https://github.com/DarthSonic/ha-xbox-status) zeigt den Status aller Xbox-Dienste und meldet Störungen.
 
 ## Installation
