@@ -112,6 +112,22 @@ async def test_refused(
     assert answer["error"]["code"] == code
 
 
+async def test_read_only_user(
+    hass: HomeAssistant,
+    sony: FakeSony,
+    entry: MockConfigEntry,
+    hass_ws_client: WebSocketGenerator,
+    hass_read_only_access_token: str,
+) -> None:
+    """Who may only read cannot change the watchlist, as with the to-do list."""
+    await setup(hass, entry)
+    client = await hass_ws_client(hass, hass_read_only_access_token)
+    assert (await ask(client, "search"))["success"]
+    answer = await ask(client, "set_watch", game_id="astrobot", enabled=True)
+    assert answer["error"]["code"] == "unauthorized"
+    assert state_of(hass, entry, "watchlist").state == "0"
+
+
 async def test_details_without_the_store(
     hass: HomeAssistant, sony: FakeSony, entry: MockConfigEntry
 ) -> None:

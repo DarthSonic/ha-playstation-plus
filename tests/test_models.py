@@ -166,3 +166,18 @@ def test_genres() -> None:
     assert genre_label("racing", "de") == "Rennspiel"
     assert genre_label("racing", "pt-BR") == "Racing"
     assert genre_label("new_code", "de") == "New code"
+
+
+@pytest.mark.parametrize(
+    "tail", [") ![x](https://evil.example/x", " 1w, https://evil.example/x", "\n", '"', "<b>"]
+)
+def test_addresses_stay_addresses(tail: str) -> None:
+    """A link or picture cannot end early in Markdown, a srcset or HTML."""
+    game = Game(
+        id="x",
+        title="X",
+        link=f"https://blog.playstation.com/a{tail}",
+        image=f"https://image.api.playstation.com/a.png{tail}",
+    )
+    assert game.link is None
+    assert game.image is None

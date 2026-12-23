@@ -1,7 +1,7 @@
 """Websocket commands of the dashboard: details of a game, the watchlist and the search.
 
-Every signed-in user may call them, like the entities they belong to: they read public games
-and change only the watchlist, which the to-do list lets every user change, too.
+Every signed-in user may read: these are public games. The watchlist may change whoever may
+control the to-do list it belongs to.
 """
 
 from __future__ import annotations
@@ -9,11 +9,14 @@ from __future__ import annotations
 from typing import Any
 
 import probatio
+from homeassistant.auth.permissions.const import POLICY_CONTROL
 from homeassistant.components import websocket_api
 from homeassistant.core import HomeAssistant, callback
+from homeassistant.exceptions import Unauthorized
 
 from .const import DOMAIN
 from .coordinator import PlaystationPlusCoordinator, WatchError
+from .entity import watchlist_entity_id
 from .notifications import watchlist_listener
 from .search import DEFAULT_SORT, MAX_QUERY, SEARCH_GROUPS, SORTS, catalog_search
 
@@ -82,6 +85,10 @@ async def ws_set_watch(
     """Put a game on the watchlist or take it off."""
     if (coordinator := _coordinator(hass, connection, msg)) is None:
         return
+    todo = watchlist_entity_id(hass, coordinator.config_entry.entry_id)
+    # Without the entity (switched off or removed) only the policy for all entities counts.
+    if not connection.user.permissions.check_entity(todo or "todo.none", POLICY_CONTROL):
+        raise Unauthorized(entity_id=todo, permission=POLICY_CONTROL)
     try:
         item = await coordinator.async_set_watch(msg["game_id"], msg["enabled"])
     except WatchError as err:

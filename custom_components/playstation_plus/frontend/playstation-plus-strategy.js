@@ -777,7 +777,9 @@ function daysText(game, T) {
 }
 
 function planTag(plan, shape = "tag") {
-  return plan in PLAN_NAMES ? `<span class="${shape} plan ${plan}">${PLAN_NAMES[plan]}</span>` : "";
+  return Object.hasOwn(PLAN_NAMES, plan)
+    ? `<span class="${shape} plan ${plan}">${PLAN_NAMES[plan]}</span>`
+    : "";
 }
 
 function ratingHtml(rating, hass, T) {

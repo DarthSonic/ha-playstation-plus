@@ -26,6 +26,7 @@ _NON_WORD_RE = re.compile(r"[\W_]+")
 _TAG_RE = re.compile(r"<[^>]*>")
 _BREAK_RE = re.compile(r"<\s*(?:br|/p|/li)\s*/?\s*>", re.IGNORECASE)
 _PRODUCT_RE = re.compile(r"[A-Za-z0-9_-]{5,80}")
+_URL_RE = re.compile(r"https://[^\s()\[\]<>\"'\\]+")
 # What Sony adds to a title for the store: "PS4™ & PS5™", "(PS5)", "Version: PS4",
 # "| PS4 & PS5", "(PlayStation Plus)", "[PS1 Emulation]".
 _SUFFIX_RE = re.compile(
@@ -110,9 +111,14 @@ def plain_description(value: Any) -> str | None:
 # --- values ------------------------------------------------------------------------------
 
 
+def safe_url(url: Any) -> str | None:
+    """An https address that stays one in HTML, in a srcset and in Markdown."""
+    return url if isinstance(url, str) and _URL_RE.fullmatch(url) else None
+
+
 def safe_image(url: Any) -> str | None:
     """A picture on one of Sony's image hosts, without its parameters."""
-    if not isinstance(url, str) or not url.startswith(IMAGE_HOSTS):
+    if (url := safe_url(url)) is None or not url.startswith(IMAGE_HOSTS):
         return None
     return url.split("?", 1)[0]
 
@@ -195,8 +201,7 @@ class Game:
         ]
         if isinstance(self.concept_id, bool) or not isinstance(self.concept_id, int):
             self.concept_id = None
-        if not isinstance(self.link, str) or not self.link.startswith("https://"):
-            self.link = None
+        self.link = safe_url(self.link)
         self.platforms = _platforms(self.platforms)
         self.image = safe_image(self.image)
         self.hero = safe_image(self.hero)

@@ -14,7 +14,7 @@ from typing import Any
 
 from homeassistant.util import dt as dt_util
 
-from .models import Game, clean_text, normalize_title, safe_image, title_key
+from .models import Game, clean_text, normalize_title, safe_image, safe_url, title_key
 
 STATUS_COMING = "coming"
 STATUS_AVAILABLE = "available"
@@ -56,14 +56,13 @@ class WatchItem:
     def from_dict(cls, data: dict[str, Any]) -> WatchItem:
         """Read from the store."""
         status = data.get("status")
-        url = data.get("url")
         return cls(
             game_id=str(data["game_id"]),
             title=clean_text(data["title"]) or str(data["game_id"]),
             created=dt_util.parse_datetime(str(data.get("created") or "")) or dt_util.utcnow(),
             keys=[str(key) for key in data.get("keys") or []],
             image=safe_image(data.get("image")),
-            url=url if isinstance(url, str) and url.startswith("https://") else None,
+            url=safe_url(data.get("url")),
             status=status if status in STATUSES else STATUS_GONE,
             completed=dt_util.parse_datetime(str(data.get("completed") or "")),
         )
