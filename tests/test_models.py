@@ -181,3 +181,19 @@ def test_addresses_stay_addresses(tail: str) -> None:
     )
     assert game.link is None
     assert game.image is None
+
+
+@pytest.mark.parametrize(
+    ("sony", "shown"),
+    [
+        ("USK Everyone", "USK 0"),
+        ("USK Restricted", "USK 18"),
+        ("USK 16", "USK 16"),
+        ("PEGI 12+", "PEGI 12"),
+        ("ESRB Everyone 10+", "ESRB Everyone 10+"),
+        ("", None),
+    ],
+)
+def test_age_ratings(sony: str, shown: str | None) -> None:
+    """One name for each rating, so the search has no filter twice."""
+    assert Game(id="x", title="X", age_rating=sony).age_rating == shown

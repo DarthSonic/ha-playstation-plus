@@ -27,6 +27,9 @@ _TAG_RE = re.compile(r"<[^>]*>")
 _BREAK_RE = re.compile(r"<\s*(?:br|/p|/li)\s*/?\s*>", re.IGNORECASE)
 _PRODUCT_RE = re.compile(r"[A-Za-z0-9_-]{5,80}")
 _URL_RE = re.compile(r"https://[^\s()\[\]<>\"'\\]+")
+_PEGI_RE = re.compile(r"^(PEGI \d+)\+$")
+# Sony's pictures of these ratings are named usk_0_everyone and usk_18_restricted.
+AGE_RATINGS = {"USK Everyone": "USK 0", "USK Restricted": "USK 18"}
 # What Sony adds to a title for the store: "PS4™ & PS5™", "(PS5)", "Version: PS4",
 # "| PS4 & PS5", "(PlayStation Plus)", "[PS1 Emulation]".
 _SUFFIX_RE = re.compile(
@@ -109,6 +112,12 @@ def plain_description(value: Any) -> str | None:
 
 
 # --- values ------------------------------------------------------------------------------
+
+
+def clean_age_rating(value: Any) -> str | None:
+    """An age rating; Sony has two names for some of them."""
+    text = clean_text(value, SHORT_MAX)
+    return AGE_RATINGS.get(text, _PEGI_RE.sub(r"\1", text)) if text else None
 
 
 def safe_url(url: Any) -> str | None:
@@ -206,7 +215,7 @@ class Game:
         self.image = safe_image(self.image)
         self.hero = safe_image(self.hero)
         self.genres = _strings(self.genres)[:GENRES_MAX]
-        self.age_rating = clean_text(self.age_rating, SHORT_MAX)
+        self.age_rating = clean_age_rating(self.age_rating)
         self.price = clean_text(self.price, SHORT_MAX)
         self.publisher = clean_text(self.publisher, NAME_MAX)
         self.streaming = self.streaming if isinstance(self.streaming, bool) else None
@@ -239,7 +248,7 @@ class Game:
         if codes := feed_genres(row):
             self.genres = codes
         rating = row.get("ageRating")
-        if isinstance(rating, dict) and (text := clean_text(rating.get("description"), SHORT_MAX)):
+        if isinstance(rating, dict) and (text := clean_age_rating(rating.get("description"))):
             self.age_rating = text
         self.release_date = parse_day(row.get("releaseDate")) or self.release_date
         if isinstance(row.get("streamingSupported"), bool):
@@ -253,7 +262,7 @@ class Game:
             self.genres = product_genres(product)
         content = product.get("contentRating")
         if not self.age_rating and isinstance(content, dict):
-            self.age_rating = clean_text(content.get("description"), SHORT_MAX)
+            self.age_rating = clean_age_rating(content.get("description"))
         value = _number(rating.get("averageRating"))
         count = _number(rating.get("totalRatingsCount"))
         if value and count and 0 < value <= 5:
