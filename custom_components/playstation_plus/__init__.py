@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import logging
 from pathlib import Path
 
 from homeassistant.components.frontend import add_extra_js_url
@@ -16,10 +17,25 @@ from homeassistant.helpers.storage import Store
 from homeassistant.helpers.typing import ConfigType
 from homeassistant.loader import async_get_integration
 
-from .const import DOMAIN, STRATEGY_FILE, STRATEGY_URL, TIER_PREMIUM
+from .const import (
+    CONF_DASHBOARD,
+    DEFAULT_DASHBOARD,
+    DOMAIN,
+    STRATEGY_FILE,
+    STRATEGY_URL,
+    TIER_PREMIUM,
+)
 from .coordinator import STORE_VERSION, PlaystationPlusConfigEntry, PlaystationPlusCoordinator
 from .sensor import sensor_keys
 from .websocket import async_register_websocket_commands
+
+try:
+    from .dashboard import async_show_dashboard
+except ImportError:
+    # It builds on inner parts of Home Assistant; without them only the sidebar entry is missing.
+    async_show_dashboard = None
+
+_LOGGER = logging.getLogger(__name__)
 
 PLATFORMS = [
     Platform.CALENDAR,
@@ -70,7 +86,19 @@ async def async_setup_entry(hass: HomeAssistant, entry: PlaystationPlusConfigEnt
     _async_remove_stale(hass, entry, coordinator.tier)
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     entry.async_on_unload(coordinator.async_start())
+    _async_add_dashboard(hass, entry)
     return True
+
+
+def _async_add_dashboard(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Show the dashboard in the sidebar, unless it is switched off in the options."""
+    if not entry.options.get(CONF_DASHBOARD, DEFAULT_DASHBOARD):
+        return
+    if async_show_dashboard is None:
+        _LOGGER.warning("The dashboard cannot be added on its own; add it under Dashboards")
+        return
+    if (remove := async_show_dashboard(hass)) is not None:
+        entry.async_on_unload(remove)
 
 
 def _async_remove_stale(hass: HomeAssistant, entry: ConfigEntry, tier: str) -> None:

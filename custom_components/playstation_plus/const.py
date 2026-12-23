@@ -10,6 +10,7 @@ CONF_REGION: Final = "region"
 CONF_TIER: Final = "tier"
 CONF_WINDOW_WEEKS: Final = "window_weeks"
 CONF_SCAN_INTERVAL: Final = "scan_interval"
+CONF_DASHBOARD: Final = "dashboard"
 
 # The plans, each with the games of the one before it.
 TIER_ESSENTIAL: Final = "essential"
@@ -71,6 +72,12 @@ MAX_DEADLINE_DAYS: Final = 14
 
 STRATEGY_URL: Final = "/playstation_plus_frontend"
 STRATEGY_FILE: Final = "playstation-plus-strategy.js"
+STRATEGY_TYPE: Final = "custom:playstation-plus"
+# The dashboard in the sidebar, at the address the dialog for a new one suggests, too.
+DASHBOARD_PATH: Final = "playstation-plus"
+DASHBOARD_TITLE: Final = "PlayStation Plus"
+DASHBOARD_ICON: Final = "mdi:sony-playstation"
+DEFAULT_DASHBOARD: Final = True
 
 # The stores that have a PlayStation Plus catalog, by country with their languages (each
 # asked on 2026-12-23). The config flow also takes any other one that answers.

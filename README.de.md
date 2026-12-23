@@ -22,7 +22,7 @@ geht durch den ganzen Katalog deines Abos.
 - **Kein Monatsspiel mehr verpassen.** Der letzte Tag zum Sichern ist ein Sensor und ein Kalendereintrag, und ein paar Tage vorher kommt eine Erinnerung.
 - **Merkliste.** Merke dir Spiele im Dashboard, oder trage einen beliebigen Titel in die To-do-Liste ein, auch einen, den PlayStation Plus noch nicht hat. Du erfährst, wenn er angekündigt wird, da ist oder entfernt wird.
 - **Benachrichtigungen überallhin.** Ein Blueprint schickt Neuigkeiten an Handys (mit Cover und Store-Link), Notify-Entitäten, Fernseher, Alexa, Sprachausgabe, als dauerhafte Benachrichtigung oder an eigene Aktionen.
-- **Dashboard inklusive.** Listen mit Covern, ein Detailfenster mit Screenshots und eine Suche mit Filtern für Katalog, Plattform, Genre, Altersfreigabe und Streaming.
+- **Dashboard inklusive.** Es steht gleich nach der Einrichtung in der Seitenleiste: Listen mit Covern, ein Detailfenster mit Screenshots und eine Suche mit Filtern für Katalog, Plattform, Genre, Altersfreigabe und Streaming.
 - **Besser mit der Integration PlayStation Network.** Nutzt du sie, bekommt das Dashboard eine Ansicht mit deinen Trophäen, deinen Freunden und deiner Konsole.
 - **In fünf Sprachen.** Deutsch, Englisch, Französisch, Spanisch und Italienisch. Korrekturen sind willkommen, als [Issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
@@ -53,6 +53,7 @@ Konfiguration und starte Home Assistant neu.
 | --- | --- | --- |
 | Neue Spiele der letzten Wochen | 5 | So lange gilt ein Spiel als neu oder als entfernt. |
 | Prüfen alle | 6 h | Stunden zwischen zwei Prüfungen. |
+| Dashboard in der Seitenleiste | an | Zeigt das fertige Dashboard. |
 
 ## Entitäten
 
@@ -115,15 +116,17 @@ actions:
 
 ## Dashboard
 
-*Einstellungen → Dashboards → Dashboard hinzufügen → PlayStation Plus* (unter *Community-Dashboards*). Ein Klick
-auf ein Spiel öffnet seine Details mit Screenshots, Beschreibung, Bewertung und dem Knopf *Merken*.
+*PlayStation Plus* erscheint in der Seitenleiste, sobald die Integration eingerichtet ist. Ein Klick auf ein Spiel
+öffnet seine Details mit Screenshots, Beschreibung, Bewertung und dem Knopf *Merken*.
 
 - **Neu:** die Monatsspiele und was in die Kataloge kam.
 - **Kommt & geht:** angekündigte Spiele, deine Merkliste und entfernte Spiele.
 - **Meine PlayStation:** nur mit der [Integration PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) von Home Assistant: Trophäen, was du und deine Freunde spielen, und deine Konsole. [Richte sie ein](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network), dann erscheint die Ansicht nach einem Neuladen der Seite.
 - **Suche:** alle Spiele deines Abos mit Text und Filtern.
 
-Das Dashboard lässt sich in seiner Rohkonfiguration anpassen. `layout: grid` zeigt Cover statt Listen;
+Dieses Dashboard lässt sich nicht bearbeiten. Für ein eigenes schalte in den Optionen *Dashboard in der
+Seitenleiste* aus und wähle dann *Einstellungen → Dashboards → Dashboard hinzufügen → PlayStation Plus* (unter
+*Community-Dashboards*). Das passt du in seiner Rohkonfiguration an. `layout: grid` zeigt Cover statt Listen;
 `my_playstation`, `search` und `sponsor` auf `false` lassen eine Ansicht oder die Fußzeile weg:
 
 ```yaml

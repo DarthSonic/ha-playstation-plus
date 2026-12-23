@@ -22,7 +22,7 @@ recorre todo el catálogo de tu suscripción.
 - **No te pierdas ningún juego mensual.** El último día para conseguirlos es un sensor y un evento del calendario, y unos días antes llega un aviso.
 - **Lista de seguimiento.** Sigue juegos desde el panel, o escribe cualquier título en la lista de tareas, aunque PlayStation Plus aún no lo tenga. Te enteras cuando se anuncia, llega o se retira.
 - **Notificaciones donde quieras.** Un blueprint envía las novedades a móviles (con portada y enlace a la Store), entidades de notificación, televisores, Alexa, texto a voz, una notificación persistente o tus propias acciones.
-- **Panel incluido.** Listas con portadas, una ventana de detalles con capturas y una búsqueda con filtros por catálogo, plataforma, género, clasificación y streaming.
+- **Panel incluido.** Está en la barra lateral nada más configurar la integración: listas con portadas, una ventana de detalles con capturas y una búsqueda con filtros por catálogo, plataforma, género, clasificación y streaming.
 - **Mejor con la integración PlayStation Network.** Si la usas, el panel gana una vista con tus trofeos, tus amigos y tu consola.
 - **En cinco idiomas.** Español, inglés, alemán, francés e italiano. Las correcciones son bienvenidas en una [issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
@@ -52,6 +52,7 @@ configuración y reinicia Home Assistant.
 | --- | --- | --- |
 | Juegos nuevos de las últimas semanas | 5 | Durante cuánto tiempo un juego cuenta como nuevo o como retirado. |
 | Comprobar cada | 6 h | Horas entre dos comprobaciones. |
+| Panel en la barra lateral | activado | Muestra el panel listo para usar. |
 
 ## Entidades
 
@@ -114,7 +115,7 @@ actions:
 
 ## Panel
 
-*Ajustes → Paneles → Añadir panel → PlayStation Plus* (en *Paneles de control de la comunidad*). Un clic en un juego abre sus
+*PlayStation Plus* aparece en la barra lateral en cuanto configuras la integración. Un clic en un juego abre sus
 detalles con capturas, descripción, valoración y el botón *Seguir*.
 
 - **Novedades:** los juegos mensuales y lo que ha llegado a los catálogos.
@@ -122,7 +123,9 @@ detalles con capturas, descripción, valoración y el botón *Seguir*.
 - **Mi PlayStation:** solo con la [integración PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) de Home Assistant: trofeos, a qué jugáis tú y tus amigos, y tu consola. [Configúrala](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network) y la vista aparece al recargar la página.
 - **Buscar:** todos los juegos de tu suscripción con texto y filtros.
 
-El panel se ajusta en su configuración en bruto. `layout: grid` muestra portadas en lugar de listas;
+Este panel no se puede editar. Para tener uno propio, desactiva *Panel en la barra lateral* en las opciones y elige
+*Ajustes → Paneles → Añadir panel → PlayStation Plus* (en *Paneles de control de la comunidad*). Ese se ajusta en su
+configuración en bruto. `layout: grid` muestra portadas en lugar de listas;
 `my_playstation`, `search` y `sponsor` en `false` quitan una vista o el pie:
 
 ```yaml

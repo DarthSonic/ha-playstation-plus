@@ -28,12 +28,14 @@
         "data": {
           "tier": "Dein Abo",
           "window_weeks": "Neue Spiele der letzten Wochen",
-          "scan_interval": "Prüfen alle"
+          "scan_interval": "Prüfen alle",
+          "dashboard": "Dashboard in der Seitenleiste"
         },
         "data_description": {
           "tier": "Essential zeigt die Monatsspiele, Extra dazu den Spielekatalog, Premium auch die Klassiker.",
           "window_weeks": "So lange gilt ein Spiel als neu oder als entfernt.",
-          "scan_interval": "Stunden zwischen zwei Prüfungen. Der Spielekatalog ändert sich etwa einmal im Monat."
+          "scan_interval": "Stunden zwischen zwei Prüfungen. Der Spielekatalog ändert sich etwa einmal im Monat.",
+          "dashboard": "Zeigt das fertige Dashboard. Ausschalten blendet es aus, zum Beispiel um stattdessen ein eigenes anzulegen, das du bearbeiten kannst."
         }
       }
     }

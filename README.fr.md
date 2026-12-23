@@ -22,7 +22,7 @@ recherche parcourt tout le catalogue de votre abonnement.
 - **Ne manquez plus un jeu mensuel.** Le dernier jour pour les récupérer est un capteur et un événement du calendrier, et un rappel arrive quelques jours avant.
 - **Liste de suivi.** Suivez des jeux depuis le tableau de bord, ou saisissez n'importe quel titre dans la liste de tâches, même absent de PlayStation Plus. Vous apprenez quand il est annoncé, arrive ou est retiré.
 - **Des notifications partout.** Un blueprint envoie les nouveautés aux téléphones (avec jaquette et lien vers le store), aux entités de notification, aux téléviseurs, à Alexa, en synthèse vocale, en notification persistante ou à vos propres actions.
-- **Tableau de bord inclus.** Des listes avec jaquettes, une fenêtre de détails avec captures d'écran et une recherche avec filtres par catalogue, plateforme, genre, classification et streaming.
+- **Tableau de bord inclus.** Il est dans la barre latérale dès la configuration : des listes avec jaquettes, une fenêtre de détails avec captures d'écran et une recherche avec filtres par catalogue, plateforme, genre, classification et streaming.
 - **Mieux avec l'intégration PlayStation Network.** Si vous l'utilisez, le tableau de bord gagne une vue avec vos trophées, vos amis et votre console.
 - **En cinq langues.** Français, anglais, allemand, espagnol et italien. Les corrections sont les bienvenues dans une [issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
@@ -53,6 +53,7 @@ configuration et redémarrez Home Assistant.
 | --- | --- | --- |
 | Nouveaux jeux des dernières semaines | 5 | Durée pendant laquelle un jeu est considéré comme nouveau ou retiré. |
 | Vérifier toutes les | 6 h | Heures entre deux vérifications. |
+| Tableau de bord dans la barre latérale | activé | Affiche le tableau de bord prêt à l'emploi. |
 
 ## Entités
 
@@ -116,15 +117,18 @@ actions:
 
 ## Tableau de bord
 
-*Paramètres → Tableaux de bord → Ajouter un tableau de bord → PlayStation Plus* (sous *Tableaux de bord
-communautaires*). Un clic sur un jeu ouvre ses détails : captures, description, note et le bouton *Suivre*.
+*PlayStation Plus* apparaît dans la barre latérale dès que l'intégration est configurée. Un clic sur un jeu ouvre
+ses détails : captures, description, note et le bouton *Suivre*.
 
 - **Nouveautés :** les jeux mensuels et ce qui a rejoint les catalogues.
 - **Arrivées et départs :** les jeux annoncés, votre liste de suivi et les jeux retirés.
 - **Ma PlayStation :** seulement avec l'[intégration PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) de Home Assistant : trophées, ce à quoi vous et vos amis jouez, et votre console. [Configurez-la](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network) et la vue apparaît après un rechargement de la page.
 - **Recherche :** tous les jeux de votre abonnement avec texte et filtres.
 
-Le tableau de bord s'ajuste dans sa configuration brute. `layout: grid` affiche des jaquettes au lieu de listes ;
+Ce tableau de bord n'est pas modifiable. Pour en avoir un à vous, désactivez *Tableau de bord dans la barre
+latérale* dans les options, puis choisissez *Paramètres → Tableaux de bord → Ajouter un tableau de bord →
+PlayStation Plus* (sous *Tableaux de bord communautaires*). Il s'ajuste dans sa configuration brute. `layout: grid`
+affiche des jaquettes au lieu de listes ;
 `my_playstation`, `search` et `sponsor` sur `false` retirent une vue ou le pied de page :
 
 ```yaml

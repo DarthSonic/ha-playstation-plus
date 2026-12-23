@@ -22,7 +22,7 @@ attraversa tutto il catalogo del tuo abbonamento.
 - **Non perdere più un gioco mensile.** L'ultimo giorno per riscattarli è un sensore e un evento del calendario, e qualche giorno prima arriva un promemoria.
 - **Giochi seguiti.** Segui i giochi dalla dashboard, oppure scrivi un titolo qualsiasi nella lista di cose da fare, anche se PlayStation Plus non lo ha ancora. Saprai quando viene annunciato, arriva o viene rimosso.
 - **Notifiche ovunque.** Un blueprint invia le novità a telefoni (con copertina e link allo Store), entità di notifica, TV, Alexa, sintesi vocale, una notifica persistente o alle tue azioni.
-- **Dashboard inclusa.** Elenchi con copertine, una finestra dei dettagli con screenshot e una ricerca con filtri per catalogo, piattaforma, genere, classificazione e streaming.
+- **Dashboard inclusa.** È nella barra laterale subito dopo la configurazione: elenchi con copertine, una finestra dei dettagli con screenshot e una ricerca con filtri per catalogo, piattaforma, genere, classificazione e streaming.
 - **Meglio con l'integrazione PlayStation Network.** Se la usi, la dashboard ottiene una vista con i tuoi trofei, i tuoi amici e la tua console.
 - **In cinque lingue.** Italiano, inglese, tedesco, francese e spagnolo. Le correzioni sono benvenute in una [issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
@@ -53,6 +53,7 @@ configurazione e riavvia Home Assistant.
 | --- | --- | --- |
 | Nuovi giochi delle ultime settimane | 5 | Per quanto tempo un gioco conta come nuovo o come rimosso. |
 | Controlla ogni | 6 h | Ore tra due controlli. |
+| Dashboard nella barra laterale | attiva | Mostra la dashboard già pronta. |
 
 ## Entità
 
@@ -115,15 +116,17 @@ actions:
 
 ## Dashboard
 
-*Impostazioni → Dashboard → Aggiungi dashboard → PlayStation Plus* (in *Dashboard della community*). Un clic su un
-gioco apre i dettagli con screenshot, descrizione, valutazione e il pulsante *Segui*.
+*PlayStation Plus* appare nella barra laterale appena configuri l'integrazione. Un clic su un gioco apre i dettagli
+con screenshot, descrizione, valutazione e il pulsante *Segui*.
 
 - **Novità:** i giochi mensili e ciò che è entrato nei cataloghi.
 - **Arrivi e partenze:** i giochi annunciati, quelli che segui e quelli rimossi.
 - **La mia PlayStation:** solo con l'[integrazione PlayStation Network](https://www.home-assistant.io/integrations/playstation_network/) di Home Assistant: trofei, a cosa giocate tu e i tuoi amici, e la tua console. [Configurala](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network) e la vista appare dopo aver ricaricato la pagina.
 - **Cerca:** tutti i giochi del tuo abbonamento con testo e filtri.
 
-La dashboard si adatta nella sua configurazione grezza. `layout: grid` mostra copertine al posto degli elenchi;
+Questa dashboard non si può modificare. Per averne una tua, disattiva *Dashboard nella barra laterale* nelle opzioni,
+poi scegli *Impostazioni → Dashboard → Aggiungi dashboard → PlayStation Plus* (in *Dashboard della community*). Quella
+si adatta nella sua configurazione grezza. `layout: grid` mostra copertine al posto degli elenchi;
 `my_playstation`, `search` e `sponsor` su `false` tolgono una vista o il piè di pagina:
 
 ```yaml

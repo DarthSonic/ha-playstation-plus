@@ -28,12 +28,14 @@
         "data": {
           "tier": "Your plan",
           "window_weeks": "New games of the last weeks",
-          "scan_interval": "Check every"
+          "scan_interval": "Check every",
+          "dashboard": "Dashboard in the sidebar"
         },
         "data_description": {
           "tier": "Essential shows the monthly games, Extra adds the Game Catalog, Premium also the classics.",
           "window_weeks": "How long a game counts as new, or as removed.",
-          "scan_interval": "Hours between two checks. The Game Catalog changes about once a month."
+          "scan_interval": "Hours between two checks. The Game Catalog changes about once a month.",
+          "dashboard": "Shows the ready-made dashboard. Turn it off to hide it, or to add one of your own that you can edit."
         }
       }
     }

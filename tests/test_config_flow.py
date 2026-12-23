@@ -17,6 +17,7 @@ from custom_components.playstation_plus.api import (
 )
 from custom_components.playstation_plus.config_flow import clean_region, default_region
 from custom_components.playstation_plus.const import (
+    CONF_DASHBOARD,
     CONF_REGION,
     CONF_SCAN_INTERVAL,
     CONF_TIER,
@@ -53,6 +54,7 @@ async def test_user_creates_entry(hass: HomeAssistant, sony: FakeSony) -> None:
         CONF_TIER: "extra",
         CONF_WINDOW_WEEKS: 5,
         CONF_SCAN_INTERVAL: 6,
+        CONF_DASHBOARD: True,
     }
 
 
@@ -95,7 +97,12 @@ async def test_options_change_and_reload(
     before = entry.runtime_data
     result = await hass.config_entries.options.async_init(entry.entry_id)
     assert result["type"] is FlowResultType.FORM
-    options = {CONF_TIER: "essential", CONF_WINDOW_WEEKS: 8, CONF_SCAN_INTERVAL: 12}
+    options = {
+        CONF_TIER: "essential",
+        CONF_WINDOW_WEEKS: 8,
+        CONF_SCAN_INTERVAL: 12,
+        CONF_DASHBOARD: False,
+    }
     result = await hass.config_entries.options.async_configure(result["flow_id"], options)
     await hass.async_block_till_done(wait_background_tasks=True)
     assert result["type"] is FlowResultType.CREATE_ENTRY

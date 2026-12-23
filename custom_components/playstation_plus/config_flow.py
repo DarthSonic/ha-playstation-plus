@@ -15,6 +15,7 @@ from homeassistant.config_entries import (
 from homeassistant.core import callback
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.selector import (
+    BooleanSelector,
     NumberSelector,
     NumberSelectorConfig,
     NumberSelectorMode,
@@ -30,10 +31,12 @@ from .api import (
     PlaystationPlusQueryError,
 )
 from .const import (
+    CONF_DASHBOARD,
     CONF_REGION,
     CONF_SCAN_INTERVAL,
     CONF_TIER,
     CONF_WINDOW_WEEKS,
+    DEFAULT_DASHBOARD,
     DEFAULT_SCAN_INTERVAL,
     DEFAULT_TIER,
     DEFAULT_WINDOW_WEEKS,
@@ -97,6 +100,7 @@ class PlaystationPlusConfigFlow(ConfigFlow, domain=DOMAIN):
                         CONF_TIER: user_input[CONF_TIER],
                         CONF_WINDOW_WEEKS: DEFAULT_WINDOW_WEEKS,
                         CONF_SCAN_INTERVAL: DEFAULT_SCAN_INTERVAL,
+                        CONF_DASHBOARD: DEFAULT_DASHBOARD,
                     },
                 )
             field = "base" if error in ("cannot_connect", "query_changed") else CONF_REGION
@@ -138,7 +142,7 @@ class PlaystationPlusConfigFlow(ConfigFlow, domain=DOMAIN):
 
 
 class PlaystationPlusOptionsFlow(OptionsFlowWithReload):
-    """Plan, time window and update interval; the entry reloads after a change."""
+    """Plan, time window, update interval and dashboard; the entry reloads after a change."""
 
     async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """Show and save the options."""
@@ -148,6 +152,7 @@ class PlaystationPlusOptionsFlow(OptionsFlowWithReload):
                     CONF_TIER: user_input[CONF_TIER],
                     CONF_WINDOW_WEEKS: int(user_input[CONF_WINDOW_WEEKS]),
                     CONF_SCAN_INTERVAL: int(user_input[CONF_SCAN_INTERVAL]),
+                    CONF_DASHBOARD: user_input[CONF_DASHBOARD],
                 }
             )
         options = self.config_entry.options
@@ -163,6 +168,9 @@ class PlaystationPlusOptionsFlow(OptionsFlowWithReload):
                     CONF_SCAN_INTERVAL,
                     default=options.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL),
                 ): _slider(MIN_SCAN_INTERVAL, MAX_SCAN_INTERVAL, "h"),
+                probatio.Required(
+                    CONF_DASHBOARD, default=options.get(CONF_DASHBOARD, DEFAULT_DASHBOARD)
+                ): BooleanSelector(),
             }
         )
         return self.async_show_form(step_id="init", data_schema=schema)

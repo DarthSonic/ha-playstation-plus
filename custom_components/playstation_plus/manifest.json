@@ -5,6 +5,7 @@
     "automation",
     "frontend",
     "http",
+    "lovelace",
     "websocket_api"
   ],
   "categories": [

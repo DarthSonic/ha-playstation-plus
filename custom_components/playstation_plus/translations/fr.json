@@ -28,12 +28,14 @@
         "data": {
           "tier": "Votre abonnement",
           "window_weeks": "Nouveaux jeux des dernières semaines",
-          "scan_interval": "Vérifier toutes les"
+          "scan_interval": "Vérifier toutes les",
+          "dashboard": "Tableau de bord dans la barre latérale"
         },
         "data_description": {
           "tier": "Essential affiche les jeux mensuels, Extra ajoute le catalogue de jeux, Premium aussi les classiques.",
           "window_weeks": "Durée pendant laquelle un jeu est considéré comme nouveau ou retiré.",
-          "scan_interval": "Heures entre deux vérifications. Le catalogue de jeux change environ une fois par mois."
+          "scan_interval": "Heures entre deux vérifications. Le catalogue de jeux change environ une fois par mois.",
+          "dashboard": "Affiche le tableau de bord prêt à l'emploi. Désactivez-le pour le masquer, ou pour en ajouter un à vous, modifiable."
         }
       }
     }

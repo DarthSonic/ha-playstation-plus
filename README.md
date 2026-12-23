@@ -22,7 +22,7 @@ goes through the whole catalog of your plan.
 - **Never miss a monthly game.** The last day to claim them is a sensor and a calendar entry, and a reminder comes a few days before.
 - **Watchlist.** Watch games from the dashboard, or type any title into the to-do list, also one PlayStation Plus does not have yet. You hear when it is announced, arrives or is removed.
 - **Notifications anywhere.** A blueprint sends news to phones (with cover and store link), notify entities, TVs, Alexa, text-to-speech, a persistent notification or your own actions.
-- **Dashboard included.** Lists with covers, a details dialog with screenshots, and a search with filters for catalog, platform, genre, age rating and streaming.
+- **Dashboard included.** It is in the sidebar right after the setup: lists with covers, a details dialog with screenshots, and a search with filters for catalog, platform, genre, age rating and streaming.
 - **Better with the PlayStation Network integration.** If you use it, the dashboard gets a view with your trophies, your friends and your console.
 - **In five languages.** English, German, French, Spanish and Italian. Corrections are welcome in an [issue](https://github.com/DarthSonic/ha-playstation-plus/issues).
 
@@ -52,6 +52,7 @@ configuration and restart Home Assistant.
 | --- | --- | --- |
 | New games of the last weeks | 5 | How long a game counts as new, or as removed. |
 | Check every | 6 h | Hours between two checks. |
+| Dashboard in the sidebar | on | Shows the ready-made dashboard. |
 
 ## Entities
 
@@ -113,15 +114,17 @@ actions:
 
 ## Dashboard
 
-*Settings → Dashboards → Add dashboard → PlayStation Plus* (under *Community dashboards*). A click on a game
-opens its details with screenshots, description, rating and the button *Watch*.
+*PlayStation Plus* appears in the sidebar as soon as the integration is set up. A click on a game opens its
+details with screenshots, description, rating and the button *Watch*.
 
 - **New:** the monthly games and what joined the catalogs.
 - **Coming & going:** announced games, your watchlist and removed games.
 - **My PlayStation:** only with the [PlayStation Network integration](https://www.home-assistant.io/integrations/playstation_network/) of Home Assistant: trophies, what you and your friends play, and your console. [Set it up](https://my.home-assistant.io/redirect/config_flow_start/?domain=playstation_network), and the view appears after a reload of the page.
 - **Search:** all games of your plan with text and filters.
 
-The dashboard can be adjusted in its raw configuration. `layout: grid` shows covers instead of lists;
+This dashboard cannot be edited. For one of your own, turn off *Dashboard in the sidebar* in the options, then
+choose *Settings → Dashboards → Add dashboard → PlayStation Plus* (under *Community dashboards*). You adjust it in
+its raw configuration. `layout: grid` shows covers instead of lists;
 `my_playstation`, `search` and `sponsor` set to `false` leave a view or the footer out:
 
 ```yaml

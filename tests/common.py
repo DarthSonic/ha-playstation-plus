@@ -26,6 +26,7 @@ from custom_components.playstation_plus.api import (
     PlaystationPlusError,
 )
 from custom_components.playstation_plus.const import (
+    CONF_DASHBOARD,
     CONF_REGION,
     CONF_SCAN_INTERVAL,
     CONF_TIER,
@@ -151,6 +152,7 @@ def make_entry(**options: Any) -> MockConfigEntry:
             CONF_TIER: TIER_PREMIUM,
             CONF_WINDOW_WEEKS: 5,
             CONF_SCAN_INTERVAL: 6,
+            CONF_DASHBOARD: True,
             **options,
         },
     )

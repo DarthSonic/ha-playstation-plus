@@ -28,12 +28,14 @@
         "data": {
           "tier": "Il tuo abbonamento",
           "window_weeks": "Nuovi giochi delle ultime settimane",
-          "scan_interval": "Controlla ogni"
+          "scan_interval": "Controlla ogni",
+          "dashboard": "Dashboard nella barra laterale"
         },
         "data_description": {
           "tier": "Essential mostra i giochi mensili, Extra aggiunge il catalogo giochi, Premium anche i classici.",
           "window_weeks": "Per quanto tempo un gioco conta come nuovo o come rimosso.",
-          "scan_interval": "Ore tra due controlli. Il catalogo giochi cambia circa una volta al mese."
+          "scan_interval": "Ore tra due controlli. Il catalogo giochi cambia circa una volta al mese.",
+          "dashboard": "Mostra la dashboard già pronta. Disattivala per nasconderla o per aggiungerne una tua, modificabile."
         }
       }
     }
