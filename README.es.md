@@ -140,6 +140,8 @@ integración, o se cargó mientras Home Assistant arrancaba. Recárgala una vez;
 
 ![La vista Buscar: un campo de búsqueda, el orden, los filtros con el número de juegos que mostraría cada uno, y los juegos con la suscripción que necesitan](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
+El pie tiene dos pequeños enlaces para apoyar el proyecto. Su *x* lo oculta durante 30 días.
+
 Este panel no se puede editar. Para tener uno propio, desactiva *Panel en la barra lateral* en las opciones y elige
 *Ajustes → Paneles → Añadir panel → PlayStation Plus* (en *Paneles de control de la comunidad*). Ese se ajusta en su
 configuración en bruto. `layout: grid` muestra portadas en lugar de listas;

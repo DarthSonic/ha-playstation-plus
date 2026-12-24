@@ -141,6 +141,8 @@ Se invece compare *Timeout waiting for strategy element*, la pagina era già ape
 
 ![La vista Ricerca: un campo di ricerca, l'ordinamento, i filtri con il numero di giochi che ciascuno mostrerebbe, e i giochi con l'abbonamento necessario](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
+Il piè di pagina ha due piccoli link per sostenere il progetto. La sua *x* lo nasconde per 30 giorni.
+
 Questa dashboard non si può modificare. Per averne una tua, disattiva *Dashboard nella barra laterale* nelle opzioni,
 poi scegli *Impostazioni → Dashboard → Aggiungi dashboard → PlayStation Plus* (in *Dashboard della community*). Quella
 si adatta nella sua configurazione grezza. `layout: grid` mostra copertine al posto degli elenchi;

@@ -142,6 +142,8 @@ ou elle a été chargée pendant le démarrage de Home Assistant. Rechargez-la u
 
 ![La vue Recherche : un champ de recherche, le tri, les filtres avec le nombre de jeux que chacun afficherait, et les jeux avec l'abonnement nécessaire](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
+Le pied de page contient deux petits liens pour soutenir le projet. Son *x* le masque pendant 30 jours.
+
 Ce tableau de bord n'est pas modifiable. Pour en avoir un à vous, désactivez *Tableau de bord dans la barre
 latérale* dans les options, puis choisissez *Paramètres → Tableaux de bord → Ajouter un tableau de bord →
 PlayStation Plus* (sous *Tableaux de bord communautaires*). Il s'ajuste dans sa configuration brute. `layout: grid`

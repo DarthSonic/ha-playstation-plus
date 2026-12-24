@@ -1,8 +1,9 @@
 /* Dashboard of the PlayStation Plus integration for Home Assistant.
  *
  * A dashboard strategy (custom:playstation-plus) that builds its views from the entities of the
- * integration, and three cards: the game lists with a details dialog, the search, and the
- * footer. No other card is needed, and nothing is loaded from other sites but Sony's pictures.
+ * integration, and two cards: the game lists with a details dialog, and the search. The footer
+ * comes from support-footer.js. No other card is needed, and nothing is loaded from other sites
+ * but Sony's pictures.
  *
  * Text from Sony (titles, descriptions, addresses) goes through esc() and safeUrl() before it
  * becomes HTML.
@@ -11,11 +12,8 @@
 const DOMAIN = "playstation_plus";
 const CARD_TYPE = "playstation-plus-games";
 const SEARCH_TYPE = "playstation-plus-search";
+// The footer of the views, from support-footer.js beside this file.
 const SUPPORT_TYPE = "playstation-plus-support";
-const SUPPORT_LINKS = {
-  github: "https://github.com/sponsors/DarthSonic",
-  kofi: "https://ko-fi.com/darthsonic",
-};
 const BLUEPRINT_IMPORT =
   "https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=" +
   "https%3A%2F%2Fgithub.com%2FDarthSonic%2Fha-playstation-plus%2Fblob%2Fmain%2Fblueprints" +
@@ -67,7 +65,6 @@ const TEXT = {
     done: "done",
     streaming: "Streaming",
     stars: "{n} of 5 stars",
-    support: { github: "Sponsor me on GitHub", kofi: "Support me on Ko-fi" },
     watch: {
       add: "Watch",
       added: "Watching",
@@ -158,7 +155,6 @@ const TEXT = {
     done: "erledigt",
     streaming: "Streaming",
     stars: "{n} von 5 Sternen",
-    support: { github: "Unterstütze mich auf GitHub", kofi: "Unterstütze mich auf Ko-fi" },
     watch: {
       add: "Merken",
       added: "Gemerkt",
@@ -252,7 +248,6 @@ const TEXT = {
     done: "terminé",
     streaming: "Streaming",
     stars: "{n} étoiles sur 5",
-    support: { github: "Soutenez-moi sur GitHub", kofi: "Soutenez-moi sur Ko-fi" },
     watch: {
       add: "Suivre",
       added: "Suivi",
@@ -347,7 +342,6 @@ const TEXT = {
     done: "hecho",
     streaming: "Streaming",
     stars: "{n} de 5 estrellas",
-    support: { github: "Patrocíname en GitHub", kofi: "Apóyame en Ko-fi" },
     watch: {
       add: "Seguir",
       added: "Siguiendo",
@@ -441,7 +435,6 @@ const TEXT = {
     done: "fatto",
     streaming: "Streaming",
     stars: "{n} stelle su 5",
-    support: { github: "Sponsorizzami su GitHub", kofi: "Sostienimi su Ko-fi" },
     watch: {
       add: "Segui",
       added: "Seguito",
@@ -693,6 +686,11 @@ function searchView(own, T, options) {
   };
 }
 
+function supportFooter() {
+  // As wide as the view, whatever its columns: by default a footer is 600 px wide and centred.
+  return { card: { type: `custom:${SUPPORT_TYPE}` }, max_width: 10000 };
+}
+
 class PlaystationPlusDashboardStrategy extends HTMLElement {
   static getCreateSuggestions(hass) {
     return { title: texts(hass).title, icon: "mdi:controller" };
@@ -719,13 +717,7 @@ class PlaystationPlusDashboardStrategy extends HTMLElement {
       }];
     }
     if (config.sponsor !== false) {
-      // The footer of a view: a section as wide as the view, below all others.
-      for (const view of views) {
-        view.sections.push(section(
-          [{ type: `custom:${SUPPORT_TYPE}`, grid_options: { columns: "full" } }],
-          view.max_columns || 4,
-        ));
-      }
+      for (const view of views) view.footer = supportFooter();
     }
     return { title: config.title || T.title, views };
   }
@@ -2310,74 +2302,9 @@ class PlaystationPlusSearchCard extends PlaystationPlusGamesCard {
   }
 }
 
-/* --- footer card: links to support the project ---------------------------------- */
-
-// Octicons' heart-fill (MIT, GitHub Inc.), as on the button of the README.
-const HEART =
-  "M7.655 14.916v-.001h-.002l-.006-.003-.018-.01a22.066 22.066 0 0 1-3.744-2.584C2.045 " +
-  "10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 " +
-  "1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.044 5.231-3.886 6.818a22.094 22.094 0 0 " +
-  "1-3.433 2.48 20.11 20.11 0 0 1-.31.17l-.018.01-.008.004a.75.75 0 0 1-.69 0Z";
-
-function supportHtml(T) {
-  // The two buttons of the README, drawn here: the dashboard loads nothing from other sites.
-  const link = (key, icon) =>
-    `<a class="sponsor ${key}" href="${SUPPORT_LINKS[key]}" target="_blank" ` +
-    `rel="noreferrer noopener">${icon}${esc(T.support[key])}</a>`;
-  return (
-    `<div class="support">` +
-    link("github", `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="${HEART}"/></svg>`) +
-    link("kofi", `<ha-icon icon="mdi:coffee" aria-hidden="true"></ha-icon>`) +
-    `</div>`
-  );
-}
-
-const SUPPORT_STYLE = `
-  :host { display: block; }
-  .support {
-    display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
-    gap: 10px 12px; padding: 18px 8px 6px; border-top: 1px solid var(--divider-color);
-  }
-  .sponsor {
-    box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px;
-    height: 30px; padding: 0 14px 0 12px; border-radius: 8px; white-space: nowrap;
-    color: #202020; text-decoration: none; font-size: 15px; font-weight: 600; line-height: 1;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial,
-      sans-serif;
-  }
-  .sponsor:hover { filter: brightness(1.07); }
-  .sponsor:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
-  .github { background: #ea4aaa; }
-  .github svg { width: 19px; height: 19px; fill: #fff; }
-  .kofi { background: #72a4f2; }
-  .kofi ha-icon { --mdc-icon-size: 20px; color: #fff; }
-`;
-
-class PlaystationPlusSupportCard extends HTMLElement {
-  setConfig(config) {
-    this._config = config || {};
-  }
-
-  set hass(hass) {
-    const T = texts(hass);
-    if (this._texts === T) return; // drawn once per language
-    this._texts = T;
-    if (!this.shadowRoot) this.attachShadow({ mode: "open" });
-    this.shadowRoot.innerHTML = `<style>${SUPPORT_STYLE}</style>${supportHtml(T)}`;
-  }
-
-  getCardSize() {
-    return 1;
-  }
-
-  getGridOptions() {
-    return { columns: "full", rows: "auto" };
-  }
-}
-
 // Building blocks, for the tests of this file.
 PlaystationPlusGamesCard.render = {
-  listHtml, dialogHtml, detailParts, statusText, watchHtml, sized, esc, texts, supportHtml,
+  listHtml, dialogHtml, detailParts, statusText, watchHtml, sized, esc, texts,
   daysText, formatDate, languages: Object.keys(TEXT), all: TEXT,
   facetsHtml, facetLabel, activeHtml, activeItems,
   searchGroups: SEARCH_GROUPS, searchSorts: SEARCH_SORTS,
@@ -2390,8 +2317,6 @@ const DOCUMENTATION = "https://github.com/DarthSonic/ha-playstation-plus#dashboa
 if (!customElements.get(CARD_TYPE)) {
   customElements.define(CARD_TYPE, PlaystationPlusGamesCard);
   customElements.define(SEARCH_TYPE, PlaystationPlusSearchCard);
-  // Not in the card picker: it is the footer of the dashboard.
-  customElements.define(SUPPORT_TYPE, PlaystationPlusSupportCard);
   customElements.define("ll-strategy-dashboard-playstation-plus", PlaystationPlusDashboardStrategy);
   window.customCards = window.customCards || [];
   window.customCards.push(

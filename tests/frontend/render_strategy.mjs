@@ -52,7 +52,6 @@ const result = {
   dashboard,
   lists,
   texts: R.all,
-  support: R.supportHtml(T),
   groups: R.searchGroups,
   sorts: R.searchSorts,
   watch: {

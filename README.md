@@ -139,6 +139,8 @@ set up, or it loaded while Home Assistant was still starting. Reload it once; cl
 
 ![The Search view: a search box, the sort order, filters with the number of games each would show, and the games with the plan they need](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
+The footer has two small links to support the project. Its *x* hides it for 30 days.
+
 This dashboard cannot be edited. For one of your own, turn off *Dashboard in the sidebar* in the options, then
 choose *Settings → Dashboards → Add dashboard → PlayStation Plus* (under *Community dashboards*). You adjust it in
 its raw configuration. `layout: grid` shows covers instead of lists;

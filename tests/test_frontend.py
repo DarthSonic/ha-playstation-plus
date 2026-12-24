@@ -135,7 +135,8 @@ async def test_views(
         ("removed", None),
     ]
     for view in views:
-        assert view["sections"][-1]["cards"][0]["type"] == "custom:playstation-plus-support"
+        assert view["footer"]["card"] == {"type": "custom:playstation-plus-support"}
+        assert "support" not in json.dumps(view["sections"])
     monthly, games, classics = result["lists"][:3]
     assert "Amnesia: The Bunker" in monthly["titles"]
     text = Tags(monthly["html"]).text
@@ -170,6 +171,7 @@ async def test_options_and_no_entities(
     dashboard = (await render(hass, tmp_path, config=config))["dashboard"]
     assert dashboard["title"] == "Mine"
     assert [v["path"] for v in dashboard["views"]] == ["new", "upcoming"]
+    assert not [v for v in dashboard["views"] if "footer" in v]
     assert "support" not in json.dumps(dashboard)
     assert '"layout": "grid"' in json.dumps(dashboard)
 
@@ -205,7 +207,7 @@ async def test_playstation_network(
 
     views = (await render(hass, tmp_path))["dashboard"]["views"]
     view = next(v for v in views if v["path"] == "my-playstation")
-    headings = [s["cards"][0].get("heading") for s in view["sections"][:-1]]
+    headings = [s["cards"][0].get("heading") for s in view["sections"]]
     assert headings == ["Me", "A friend", "PlayStation 5"]
     kinds = [card["type"] for card in view["sections"][0]["cards"]]
     assert kinds == ["heading", "conditional", "tile", "tile", "tile", "statistics-graph"]

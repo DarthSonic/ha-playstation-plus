@@ -141,6 +141,9 @@ wurde geladen, während Home Assistant noch startete. Lade sie einmal neu; die A
 
 ![Die Ansicht Suche: Suchfeld, Sortierung, Filter mit der Zahl der Spiele, die jeder zeigen würde, und die Spiele mit dem nötigen Abo](https://raw.githubusercontent.com/DarthSonic/ha-playstation-plus/main/docs/images/search.jpg)
 
+Die Fußzeile enthält zwei kleine Links zur Unterstützung des Projekts. Das *x* darin blendet sie für 30 Tage
+aus.
+
 Dieses Dashboard lässt sich nicht bearbeiten. Für ein eigenes schalte in den Optionen *Dashboard in der
 Seitenleiste* aus und wähle dann *Einstellungen → Dashboards → Dashboard hinzufügen → PlayStation Plus* (unter
 *Community-Dashboards*). Das passt du in seiner Rohkonfiguration an. `layout: grid` zeigt Cover statt Listen;

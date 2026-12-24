@@ -72,6 +72,8 @@ MAX_DEADLINE_DAYS: Final = 14
 
 STRATEGY_URL: Final = "/playstation_plus_frontend"
 STRATEGY_FILE: Final = "playstation-plus-strategy.js"
+# The footer of the dashboard, a file of the template.
+SUPPORT_FILE: Final = "support-footer.js"
 STRATEGY_TYPE: Final = "custom:playstation-plus"
 # The dashboard in the sidebar, at the address the dialog for a new one suggests, too.
 DASHBOARD_PATH: Final = "playstation-plus"
